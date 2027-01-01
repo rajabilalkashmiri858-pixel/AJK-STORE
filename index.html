@@ -130,3 +130,11 @@
                     function showCart(){let rows=cart.map(c=>{let p=db.products.find(x=>x.id===c.id);return p?`<div class="row panel"><div><b>${esc(p.name)}</b><div class="muted">${money(p.price)} × ${c.qty}</div></div><div class="qty"><button class="secondary" onclick="changeQty(${p.id},-1)">−</button>${c.qty}<button class="secondary" onclick="changeQty(${p.id},1)">+</button><button class="danger small" onclick="removeCart(${p.id})">✕</button></div></div>`:''}).join('');let total=cart.reduce((a,c)=>a+(db.products.find(p=>p.id===c.id)?.price||0)*c.qty,0);openModal('🛒 Your Cart',`${rows||'<div class="empty">Your cart is empty.</div>'}<div class="row"><b>Total</b><b class="price">${money(total)}</b></div>${cart.length?'<button class="dark" onclick="checkout()">Checkout / Place Order</button>':''}`)}
                     function changeQty(id,d){let c=cart.find(x=>x.id===id),p=db.products.find(x=>x.id===id);if(!c)return;c.qty=Math.max(1,Math.min(p.stock,c.qty+d));updateCart();showCart()}function removeCart(id){cart=cart.filter(x=>x.id!==id);updateCart();showCart()}
                     function checkout(){let total=cart.reduce((a,c)=>a+(db.products.find(p=>p.id===c.id)?.price||0)*c.qty,0);openModal('آرڈر کی Details',`<form id="checkoutForm" onsubmit="placeOrder(event)"><div cla
+
+واٹسپ کا لوگو بھی لگاو 
+
+
+
+
+
+
