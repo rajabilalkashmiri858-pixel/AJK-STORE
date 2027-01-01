@@ -1,55 +1,232 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ur">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f47b08">
-<meta name="description" content="AJK STORE — mobile accessories, smart gadgets and wholesale deals across Pakistan.">
-<title>AJK STORE | Mobile Accessories & Gadgets</title>
+<meta name="theme-color" content="#064b25">
+<title>AJK STORE — Shop Smart, Live Better</title>
 <style>
-:root{--orange:#f47b08;--orange2:#ff9a22;--ink:#111214;--muted:#777b82;--cream:#fffaf3;--line:#e9e6e0;--green:#18b968;--white:#fff;--shadow:0 14px 40px rgba(20,20,20,.09)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.55}button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
-.topline{background:#171819;color:#eee;font-size:12px;padding:8px 0}.topline .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.topline strong{color:#ffb34f}
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.head{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:-1px;font-size:24px}.brandmark{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#ffad37,#ef6b00);display:grid;place-items:center;color:#171819;font-weight:1000;font-size:24px;box-shadow:0 5px 14px #f47b0833}.brand small{display:block;font-size:9px;letter-spacing:3px;color:#888;font-weight:800;line-height:1}.brand em{font-style:normal;color:var(--orange)}.nav{display:flex;gap:26px;align-items:center;font-size:14px;font-weight:650;color:#4e5054}.nav a:hover{color:var(--orange)}.head-actions{display:flex;align-items:center;gap:10px}.iconbtn{border:1px solid var(--line);background:white;border-radius:13px;width:43px;height:43px;display:grid;place-items:center;cursor:pointer;position:relative;font-size:19px}.iconbtn:hover{border-color:var(--orange);color:var(--orange)}.count{position:absolute;right:-6px;top:-7px;background:var(--orange);color:white;border-radius:20px;min-width:19px;height:19px;padding:0 5px;font-size:11px;display:grid;place-items:center}.menu-toggle{display:none}
-.searchbar{padding:0 0 14px}.searchbox{display:flex;border:2px solid var(--orange);border-radius:999px;overflow:hidden;background:#fff;max-width:760px;margin:auto}.searchbox input{border:0;outline:0;padding:13px 20px;flex:1;min-width:0;font-size:15px}.searchbox button{border:0;background:var(--orange);color:white;padding:0 25px;font-size:20px;cursor:pointer}
-.hero{padding:36px 0 28px;background:radial-gradient(circle at 90% 12%,#ffe2bf 0 11%,transparent 11.2%),radial-gradient(circle at 5% 95%,#fff0df 0 16%,transparent 16.2%),linear-gradient(130deg,#fffaf4,#fff 58%,#fff4e8)}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:34px}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff0dc;color:#a65300;border:1px solid #ffdbb0;border-radius:99px;padding:7px 13px;font-size:11px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.hero h1{font-size:clamp(36px,5vw,60px);line-height:1.05;letter-spacing:-2.6px;margin:18px 0 14px}.hero h1 span{color:var(--orange)}.hero p{font-size:17px;color:#686c72;max-width:530px;margin:0 0 23px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{border:0;border-radius:12px;padding:13px 19px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}.primary{background:var(--orange);color:#fff;box-shadow:0 8px 20px #f47b0833}.primary:hover{background:#dc6800;transform:translateY(-1px)}.secondary{background:#fff;border:1px solid var(--line);color:#242629}.hero-photo{min-height:370px;border-radius:28px;overflow:hidden;position:relative;background:#171819;box-shadow:var(--shadow)}.hero-photo img{width:100%;height:100%;min-height:370px;object-fit:cover;display:block;opacity:.88}.photo-label{position:absolute;left:18px;bottom:18px;background:#171819eF;color:white;border:1px solid #ffffff22;padding:13px 16px;border-radius:15px}.photo-label b{display:block;color:#ffad37;font-size:13px}.photo-label span{font-size:12px;color:#ddd}
-.trust{padding:15px 0 25px}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.trust-card{border:1px solid var(--line);border-radius:16px;padding:15px;display:flex;align-items:center;gap:12px;background:#fff}.trust-icon{width:40px;height:40px;border-radius:12px;background:#fff1e2;color:var(--orange);display:grid;place-items:center;font-size:20px}.trust-card b{display:block;font-size:13px}.trust-card small{color:var(--muted);font-size:11px}
-.section{padding:45px 0}.section.soft{background:var(--cream)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.section-head h2{font-size:clamp(24px,3vw,32px);letter-spacing:-1px;margin:7px 0 0}.section-head p{color:var(--muted);margin:5px 0 0;font-size:14px}.textlink{color:var(--orange);font-weight:800;font-size:13px}
-.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:13px}.cat{background:white;border:1px solid var(--line);border-radius:17px;padding:18px 10px;text-align:center;cursor:pointer;transition:.2s}.cat:hover{transform:translateY(-4px);border-color:#ffbd7a;box-shadow:var(--shadow)}.cat .emoji{width:58px;height:58px;border-radius:18px;background:#fff3e7;margin:0 auto 10px;display:grid;place-items:center;font-size:28px}.cat b{font-size:13px;display:block}.cat small{color:#92959a;font-size:11px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.filter{border:1px solid var(--line);background:#fff;border-radius:30px;padding:8px 14px;font-size:12px;font-weight:750;cursor:pointer;color:#666}.filter.active,.filter:hover{background:var(--ink);border-color:var(--ink);color:white}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{border:1px solid var(--line);border-radius:18px;background:white;overflow:hidden;transition:.2s;position:relative}.product:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.product-img{height:190px;background:linear-gradient(145deg,#fff7ed,#f2f2f2);display:grid;place-items:center;overflow:hidden;position:relative}.product-img img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.tag{position:absolute;top:11px;left:11px;background:#171819;color:white;border-radius:7px;padding:4px 8px;font-size:10px;font-weight:800}.product-info{padding:14px}.product-info small{color:var(--orange);font-size:10px;font-weight:850;text-transform:uppercase;letter-spacing:1px}.product-info h3{font-size:14px;margin:5px 0 8px;line-height:1.35}.price{font-size:18px;font-weight:900}.price span{font-size:11px;color:#999;font-weight:500}.product-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:12px}.add{background:#fff1e2;color:#b65b00;border:0;border-radius:10px;padding:9px 12px;font-size:12px;font-weight:850;cursor:pointer}.add:hover{background:var(--orange);color:white}.rating{font-size:11px;color:#d88b00}
-.deal{background:#151617;color:white;border-radius:23px;padding:30px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;overflow:hidden;position:relative}.deal:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff14;border-radius:50%;right:8%;top:-160px;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05}.deal h2{font-size:29px;margin:10px 0 5px;letter-spacing:-1px}.deal p{color:#b9bbbe;margin:0}.deal .btn{position:relative;z-index:1}
-.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{border:1px solid var(--line);border-radius:18px;padding:22px;background:white}.feature .num{width:38px;height:38px;border-radius:12px;background:var(--orange);color:white;display:grid;place-items:center;font-weight:900}.feature h3{font-size:16px;margin:13px 0 5px}.feature p{font-size:13px;color:var(--muted);margin:0}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}.about img{width:100%;height:330px;object-fit:cover;border-radius:22px}.about h2{font-size:34px;line-height:1.1;letter-spacing:-1.4px;margin:12px 0}.about p{color:var(--muted)}
-.member{background:#111314;color:white;border-radius:24px;padding:30px;position:relative;overflow:hidden}.member:after{content:"";position:absolute;right:-40px;top:-80px;width:230px;height:230px;border:1px solid #f47b0844;border-radius:50%;box-shadow:0 0 0 30px #f47b0810,0 0 0 60px #f47b0808}.member h2{font-size:28px;margin:15px 0 8px}.member p{color:#c5c5c5;max-width:620px}.member ul{padding-left:20px;color:#ddd}.member li{margin:7px 0}.member .btn{background:var(--green);color:white;position:relative;z-index:1}
-.footer{background:#111314;color:#c5c6c8;padding:42px 0 20px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:28px}.footer .brand{color:white;margin-bottom:12px}.footer p{font-size:13px;color:#999}.footer h4{color:#ff9a22;font-size:11px;letter-spacing:2px;margin:5px 0 15px}.footer a{display:block;font-size:13px;margin:9px 0;color:#c5c6c8}.footer a:hover{color:#ff9a22}.footline{border-top:1px solid #ffffff14;margin-top:30px;padding-top:17px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#888}
-.mobile-nav{display:none}.float-wa{position:fixed;right:18px;bottom:22px;z-index:30;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#20c66b;color:white;font-size:25px;box-shadow:0 8px 25px #0003;border:3px solid white}.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:#171819;color:white;padding:11px 17px;border-radius:12px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:60}.toast.show{opacity:1;transform:translate(-50%,0)}
-.modal-back{display:none;position:fixed;inset:0;background:#0008;z-index:50;align-items:center;justify-content:center;padding:18px}.modal-back.show{display:flex}.modal{background:white;border-radius:20px;width:min(520px,100%);max-height:85vh;overflow:auto;padding:22px;box-shadow:var(--shadow)}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal h2{margin:0;font-size:22px}.close{border:0;background:#f2f2f2;border-radius:9px;width:35px;height:35px;cursor:pointer}.cart-row{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:12px 0;font-size:13px}.cart-row button{border:0;background:#fff0e8;color:#c35b00;border-radius:7px;padding:3px 8px;cursor:pointer}.cart-total{display:flex;justify-content:space-between;font-weight:900;font-size:18px;padding:15px 0}.empty{color:#888;text-align:center;padding:25px}
-@media(max-width:850px){.nav{display:none}.menu-toggle{display:grid}.hero-grid{grid-template-columns:1fr}.hero-photo,.hero-photo img{min-height:270px}.categories{grid-template-columns:repeat(3,1fr)}.products{grid-template-columns:repeat(2,1fr)}.trust-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.about img{height:250px}}
-@media(max-width:560px){.wrap{width:min(100% - 26px,1160px)}.topline .wrap span:last-child{display:none}.head{height:66px}.brand{font-size:20px}.brandmark{width:36px;height:36px}.head-actions{gap:6px}.iconbtn{width:37px;height:37px}.searchbar{padding-bottom:11px}.searchbox input{padding:11px 14px;font-size:13px}.searchbox button{padding:0 17px}.hero{padding:25px 0 18px}.hero h1{font-size:39px}.hero p{font-size:14px}.hero-photo,.hero-photo img{min-height:220px}.trust-grid{gap:8px}.trust-card{padding:10px}.trust-icon{width:34px;height:34px}.section{padding:32px 0}.categories{gap:8px}.cat{padding:13px 5px}.cat .emoji{width:48px;height:48px;font-size:23px}.cat b{font-size:11px}.products{gap:10px}.product-img{height:145px}.product-info{padding:11px}.product-info h3{font-size:12px}.price{font-size:16px}.deal{grid-template-columns:1fr;padding:22px}.deal h2{font-size:24px}.feature-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr;gap:18px}.footer-grid>div:first-child{grid-column:1/-1}.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);z-index:25;justify-content:space-around;padding:7px 4px calc(7px + env(safe-area-inset-bottom));box-shadow:0 -5px 20px #0000000b}.mobile-nav a{font-size:10px;color:#777;text-align:center;min-width:55px}.mobile-nav b{display:block;font-size:19px;color:#777;line-height:1.3}.mobile-nav a.active,.mobile-nav a.active b{color:var(--orange)}.float-wa{bottom:78px;width:48px;height:48px}.toast{bottom:140px}.footline{padding-bottom:65px}}
+:root{--green:#08752f;--deep:#043d20;--lime:#b7f35b;--gold:#ffd34e;--ink:#14251b;--muted:#64736a;--bg:#f3f7f3;--white:#fff;--line:#e2ebe4;--red:#e63737}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+button,input,select{font:inherit}button{cursor:pointer}
+.topline{background:linear-gradient(90deg,#032d18,#08752f);color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:700;letter-spacing:.2px}
+.header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 3px 15px #0b3c1b12}
+.headrow{max-width:1100px;margin:auto;padding:12px 14px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:9px;min-width:0;flex:1}
+.brandmark{width:48px;height:45px;border-radius:12px;background:linear-gradient(145deg,#0b9a42,#03431f);display:grid;place-items:center;color:white;font-size:25px;box-shadow:0 4px 12px #08752f35}
+.brandname{font-size:clamp(23px,6vw,34px);line-height:.92;font-weight:1000;letter-spacing:-1.5px;color:#08752f}
+.brandname span{color:#101c15}.tagline{font-size:10px;font-weight:800;color:#4b5c50;margin-top:5px;letter-spacing:.35px}
+.cartbtn{border:0;background:#eff8f0;color:var(--deep);border-radius:13px;padding:10px 12px;font-weight:900;position:relative}
+.cartcount{background:#e33131;color:white;border-radius:20px;padding:2px 6px;font-size:10px;position:absolute;right:-5px;top:-6px}
+.searchrow{max-width:1100px;margin:auto;padding:0 14px 12px;display:flex;gap:7px}
+.searchrow input{min-width:0;flex:1;border:1px solid #dce8de;border-radius:24px;padding:12px 15px;background:#f9fcf9;outline:none}
+.searchrow input:focus{border-color:var(--green)}
+.searchrow button,.primary{border:0;background:linear-gradient(135deg,#0a8b3b,#045323);color:#fff;padding:0 18px;border-radius:24px;font-weight:800}
+.nav{max-width:1100px;margin:auto;padding:0 12px 10px;display:flex;gap:6px;overflow:auto}
+.nav a{white-space:nowrap;text-decoration:none;color:#294435;font-size:12px;font-weight:800;padding:8px 12px;border-radius:20px;background:#f1f7f1}
+.nav a:first-child{background:#e0f4e4;color:#08752f}
+main{max-width:1100px;margin:0 auto;padding:12px}
+.hero{min-height:230px;border-radius:20px;overflow:hidden;position:relative;background:linear-gradient(105deg,#042f1d 0%,#07572b 48%,#0a8a42 100%);color:#fff;display:flex;align-items:center;padding:22px;box-shadow:0 8px 22px #063d2024}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,#b8ed7b55,transparent 27%),linear-gradient(135deg,transparent 40%,#ffffff0d 40%,transparent 72%)}
+.hero-copy{position:relative;z-index:2;max-width:68%}
+.eyebrow{color:#d8ff9b;font-size:11px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase}
+.hero h1{font-size:clamp(35px,9vw,66px);line-height:.9;margin:12px 0 8px;font-weight:1000;letter-spacing:-2px}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:13px;line-height:1.5;color:#e5f5e9;margin:10px 0 17px}
+.hero .primary{padding:12px 18px;border-radius:22px;background:var(--gold);color:#16331e}
+.flag-wrap{position:absolute;right:12px;top:22px;width:112px;transform:rotate(5deg);filter:drop-shadow(0 8px 8px #001c14aa)}
+.flag{height:67px;background:#08752f;border:2px solid #dce8dd;border-radius:2px;position:relative;overflow:hidden}
+.flag:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 8px,#fff 8px 12px)}
+.flag:after{content:"☾ ★";position:absolute;left:33px;top:15px;color:white;font-size:20px;letter-spacing:2px;text-shadow:0 1px 3px #00351b}
+.flagpole{position:absolute;left:-5px;top:-5px;width:4px;height:100px;background:#d8e1d9;border-radius:4px}
+.hero-stamp{position:absolute;right:14px;bottom:18px;border:1px solid #f5d45b;color:#ffe17a;border-radius:12px;padding:8px 10px;font-size:11px;font-weight:900;background:#001f16a8}
+.section{margin-top:20px}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:0 2px 11px}
+.sectionhead h2{font-size:18px;margin:0;color:#123b23}
+.sectionhead a{font-size:12px;color:var(--green);font-weight:900;text-decoration:none}
+.categories{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.cat{background:#fff;border:1px solid #dceade;border-radius:14px;padding:12px 4px;text-align:center;color:#15532c;font-size:11px;font-weight:800;box-shadow:0 3px 10px #143d1a09}
+.cat b{display:block;font-size:24px;margin-bottom:5px}
+.offer{border-radius:18px;overflow:hidden;background:linear-gradient(110deg,#031f12,#075b2b 65%,#0b8c3e);color:#fff;padding:17px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative}
+.offer:after{content:"✦  ✧  ✦";position:absolute;right:8px;top:5px;color:#b7f35b55;font-size:24px}
+.offer small{color:#ffdf67;font-weight:900;text-transform:uppercase;letter-spacing:1px}
+.offer h2{font-size:clamp(25px,7vw,42px);line-height:.98;margin:7px 0}
+.offer h2 span{color:#ffdf37}
+.offer p{font-size:11px;color:#e4f3e8;margin:5px 0 12px}
+.offer button{border:0;border-radius:20px;background:#f04436;color:#fff;padding:10px 15px;font-weight:900}
+.gift{font-size:62px;filter:drop-shadow(0 5px 5px #001c12aa);z-index:1}
+.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.product{background:#fff;border:1px solid #e2eae3;border-radius:15px;overflow:hidden;box-shadow:0 3px 12px #183c1c0b;position:relative}
+.product-img{height:135px;background:linear-gradient(145deg,#f5f8f5,#e8f1e9);display:grid;place-items:center;font-size:65px}
+.product-body{padding:10px}
+.product h3{font-size:13px;margin:0 0 6px}
+.price{font-size:15px;color:#d52d2d;font-weight:1000}
+.old{font-size:10px;color:#8a958e;text-decoration:line-through;margin-left:5px}
+.discount{position:absolute;top:8px;right:8px;background:#08752f;color:white;border-radius:15px;padding:4px 7px;font-size:9px;font-weight:900}
+.add{width:100%;border:0;background:#08752f;color:#fff;border-radius:9px;padding:9px 5px;font-size:11px;font-weight:900;margin-top:9px}
+.empty{grid-column:1/-1;text-align:center;background:white;padding:25px;border-radius:14px;color:var(--muted)}
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 5px}
+.benefit{text-align:center;font-size:10px;font-weight:800;color:#31543b}
+.benefit b{display:block;font-size:21px;margin-bottom:4px}
+.whatsapp{margin:18px 0 12px;background:linear-gradient(100deg,#043c20,#08752f);border-radius:15px;padding:13px;color:#fff;display:flex;align-items:center;gap:12px;text-decoration:none;box-shadow:0 5px 15px #07572b22}
+.waicon{width:47px;height:47px;flex:0 0 47px;border-radius:50%;display:grid;place-items:center;background:#20c96b;color:#fff;font-size:27px;border:2px solid #fff}
+.whatsapp strong{display:block;font-size:14px}.whatsapp span{display:block;color:#ffe36d;font-size:17px;font-weight:1000;margin-top:3px}
+.footer{text-align:center;color:#758179;font-size:10px;padding:10px 10px 88px}
+.bottomnav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;border-top:1px solid #dce8de;display:flex;justify-content:space-around;padding:8px 3px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 15px #102d170c}
+.bottomnav button{border:0;background:none;color:#506156;font-size:10px;font-weight:800;min-width:0}
+.bottomnav b{display:block;font-size:19px;margin-bottom:2px}.bottomnav button.active{color:#08752f}
+.modalback{position:fixed;inset:0;background:#00180dcc;z-index:50;display:none;align-items:flex-end;justify-content:center;padding:12px}
+.modalback.show{display:flex}
+.modal{background:#fff;width:min(100%,520px);max-height:88vh;overflow:auto;border-radius:20px;padding:18px}
+.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.modalhead h2{margin:0;font-size:19px}.close{border:0;background:#eef4ef;border-radius:50%;width:34px;height:34px;font-size:20px}
+.cartline{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+.cartline button{border:0;background:#ffeded;color:#b22;border-radius:7px;padding:4px 8px}
+.total{display:flex;justify-content:space-between;font-weight:1000;padding:14px 0}
+.formgrid{display:grid;gap:9px}.formgrid input,.formgrid select{width:100%;padding:11px;border:1px solid #dce8de;border-radius:10px}
+.formgrid button{padding:12px;border:0;border-radius:10px;background:var(--green);color:#fff;font-weight:900}
+.note{font-size:11px;color:#68766d;line-height:1.5}
+@media(min-width:650px){.products{grid-template-columns:repeat(4,minmax(0,1fr))}.product-img{height:170px}.hero{min-height:300px}.hero-copy{max-width:60%}.flag-wrap{width:155px}.flag{height:92px}.flag:after{font-size:28px;left:46px;top:20px}.categories{gap:12px}.cat{font-size:13px}.gift{font-size:85px}}
 </style>
 </head>
 <body>
-<div class="topline"><div class="wrap"><span>🚚 Delivery across Pakistan</span><span><strong>Wholesale deals</strong> • Shop smart with AJK STORE</span></div></div>
-<header>
-  <div class="wrap head">
-    <button class="iconbtn menu-toggle" id="menuBtn" aria-label="Open menu">☰</button>
-    <a class="brand" href="#home"><span class="brandmark">A</span><span>AJK<em>STORE</em><small>GADGETS & ACCESSORIES</small></span></a>
-    <nav class="nav" id="nav"><a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-    <div class="head-actions"><button class="iconbtn" id="accountBtn" aria-label="Account">♙</button><button class="iconbtn" id="cartBtn" aria-label="Shopping cart">🛒<span class="count" id="cartCount">0</span></button></div>
+<div class="topline">📣 Welcome to AJK STORE · Shop Smart, Live Better!　 |　 🚚 Delivery across Pakistan</div>
+<header class="header">
+  <div class="headrow">
+    <div class="brand">
+      <div class="brandmark">🛍</div>
+      <div><div class="brandname">AJK <span>STORE</span></div><div class="tagline">SHOP SMART, LIVE BETTER</div></div>
+    </div>
+    <button class="cartbtn" onclick="openCart()">🛒 Cart <span class="cartcount" id="cartCount">0</span></button>
   </div>
-  <div class="wrap searchbar"><form class="searchbox" id="searchForm"><input id="searchInput" type="search" placeholder="Search chargers, earbuds, cables..." aria-label="Search products"><button aria-label="Search">⌕</button></form></div>
+  <div class="searchrow"><input id="search" placeholder="Search products..." oninput="renderProducts()"><button onclick="renderProducts()">Search</button></div>
+  <nav class="nav"><a href="#home">Home</a><a href="#categories">Categories</a><a href="#offers">Offers</a><a href="#products">Products</a><a href="#contact">Contact</a></nav>
 </header>
 <main id="home">
-<section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">✦ Your trusted gadget destination</span><h1>Upgrade your tech.<br><span>Power your day.</span></h1><p>Discover everyday mobile accessories and smart gadgets at great value. Browse our collection and send your order directly to WhatsApp.</p><div class="actions"><a class="btn primary" href="#products">Explore products →</a><a class="btn secondary" href="#categories">Browse categories</a></div></div><div class="hero-photo"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=85" alt="Modern smartphone and technology accessories"><div class="photo-label"><b>AJK STORE COLLECTION</b><span>Accessories • Gadgets • Everyday tech</span></div></div></div></section>
-<section class="trust"><div class="wrap trust-grid"><div class="trust-card"><span class="trust-icon">🚚</span><div><b>Pakistan-wide delivery</b><small>Delivery options available</small></div></div><div class="trust-card"><span class="trust-icon">💬</span><div><b>WhatsApp support</b><small>Talk to our team</small></div></div><div class="trust-card"><span class="trust-icon">🛍️</span><div><b>Easy ordering</b><small>Send your cart in one tap</small></div></div><div class="trust-card"><span class="trust-icon">✨</span><div><b>Gadget essentials</b><small>Useful tech for every day</small></div></div></div></section>
-<section class="section soft" id="categories"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Shop by interest</span><h2>Explore categories</h2><p>Find the accessories you need in a few taps.</p></div><a class="textlink" href="#products">View products →</a></div><div class="categories">
-<button class="cat" data-cat="Chargers"><span class="emoji">🔌</span><b>Chargers</b><small>Power up</small></button><button class="cat" data-cat="Cables"><span class="emoji">🔗</span><b>Data Cables</b><small>Stay connected</small></button><button class="cat" data-cat="Audio"><span class="emoji">🎧</span><b>Audio</b><small>Listen better</small></button><button class="cat" data-cat="Power Banks"><span class="emoji">🔋</span><b>Power Banks</b><small>Power on the go</small></button><button class="cat" data-cat="Smart Gadgets"><span class="emoji">⌚</span><b>Smart Gadgets</b><small>Stay smart</small></button><button class="cat" data-cat="Accessories"><span class="emoji">📱</span><b>Accessories</b><small>Daily essentials</small></button>
-</div></div></section>
-<section class="section" id="products"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Featured collection</span><h2>Popular products</h2><p>Sample listings — replace names and prices with your actual stock.</p></div><span class="textlink" id="resultCount">6 products</span></div><div class="filters"><button class="filter active" data-filter="All">All products</button><button class="filter" data-filter="Chargers">Chargers</button><button class="filter" data-filter="Cables">Cables</button><button class="filter" data-filter="Audio">Audio</button><button class="filter" data-filter="Power Banks">Power banks</button><button class="filter" data-filter="Smart Gadgets">Smart gadgets</button></div><div class="products" id="productGrid">
-<article class="product" data-cat="Chargers" data-name="Fast USB Wall Charger"><div class="product-img"><span class="tag">POPULAR</span><img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80" alt="USB wall charger"></div><div class="product-info"><small>Chargers</small><h3>Fast USB Wall Charger</h3><div class="price">Rs. 1,250 <span>/ sample</span></div><div class="product-bottom"><span class="rating">★★★★★</span><button class="add" data-id="1">+ Add to cart</button></div></div></article>
-<article class="product" data-cat="Audio" data-name="Wireless Bluetooth Earbuds"><div class="product-img"><span class="tag">TRENDING</span><img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=600&q=80" alt="Wireless earbuds"></div><div class="product-info"><small>Audio</small><h3>Wireless Bluetooth Earbuds</h3><div class="price">Rs. 2,450 <span>/ sample</span></div><div class="product-bottom"><span class="rating">★★★★★</span><button class="add" data-id="2">+ Add to cart</button></div></div></article>
-<article class="product" data-cat="Cables" data-name="Braided Fast Charging Cable"><div class="product-img"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80" alt="Charging cable"></div><div class="product-info"><small>Cables</small><h3>Braided Fast Charging Cable</h3><div class="price">Rs. 450 <span>/ sample</span></div><div class="product-bottom"><span class="rating">★★★★★</span><button class="add" data-id="3">+ Add to cart</button></div></div></article>
-<article class="product" data-cat="Power Banks" data-name="Portable Power Bank"><div class="product-img"><span class="tag">ESSENTIAL</span><img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=600&q=80" alt="Portable power bank"></div><div class="product-info"><small>Power banks</small><h3>Portable Power Bank</h3><div class="price">Rs. 3,200 <span>/ sample</span></div><div class="product-bottom"><span class="rating">★★★★★</span><button class="add" data-id="4">+ Add to cart</button></div></div></article>
-<article class="product" data-cat="Smart Gadgets" data-name="Smart Watch"><div class="product-img"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Smart watch"></div><div class="product-info"><small>Smart gadgets</small><h3>Smart Watch</h3><div class="price">Rs. 4,500 <span>/ sample</span></div><div class="product-bottom"><span class="rating">★★★★★</span><button class="add" data-id="5">+ Add to cart</button></div></div></article>
-<article class="product" data-cat="Accessories" data-name="Mobile Phone Stand"><div class="product-img"><img src="https://images.unsplash.com/photo-1
+  <section class="hero">
+    <div class="flag-wrap"><div class="flag"></div><div class="flagpole"></div></div>
+    <div class="hero-copy">
+      <div class="eyebrow">Proud to be Kashmiri</div>
+      <h1>AJK <span>STORE</span></h1>
+      <p>Discover great products, enjoy special prices and shop with confidence.</p>
+      <button class="primary" onclick="document.getElementById('products').scrollIntoView()">Shop Now →</button>
+    </div>
+    <div class="hero-stamp">KASHMIR · OUR PRIDE</div>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="sectionhead"><h2>Shop by Category</h2><a href="#products">View products →</a></div>
+    <div class="categories">
+      <button class="cat" onclick="chooseCategory('Mobiles')"><b>📱</b>Mobiles</button>
+      <button class="cat" onclick="chooseCategory('Accessories')"><b>🎧</b>Accessories</button>
+      <button class="cat" onclick="chooseCategory('Fashion')"><b>👕</b>Fashion</button>
+      <button class="cat" onclick="chooseCategory('Home')"><b>🏠</b>Home</button>
+      <button class="cat" onclick="chooseCategory('Gifts')"><b>🎁</b>Gifts</button>
+    </div>
+  </section>
+
+  <section class="section offer" id="offers">
+    <div><small>✦ Special offer ✦</small><h2>1 Ka Sath<br><span>1 FREE!</span></h2><p>Check the latest deals at AJK STORE.</p><button onclick="document.getElementById('products').scrollIntoView()">Shop Offers →</button></div>
+    <div class="gift">🎁</div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="sectionhead"><h2>🔥 Featured Products</h2><a href="#products" onclick="clearCategory()">View all →</a></div>
+    <div class="products" id="productGrid"></div>
+  </section>
+
+  <section class="section benefits">
+    <div class="benefit"><b>🛡️</b>Secure Orders</div>
+    <div class="benefit"><b>🚚</b>Delivery</div>
+    <div class="benefit"><b>🎧</b>Customer Support</div>
+    <div class="benefit"><b>↩️</b>Easy Returns</div>
+  </section>
+
+  <a class="whatsapp" id="waLink" href="#" onclick="return orderWhatsApp()">
+    <div class="waicon">☎</div><div><strong>Order on WhatsApp</strong><span id="waNumber">+92 YOUR NUMBER</span></div>
+  </a>
+  <div class="footer">AJK STORE · Shop Smart, Live Better<br>© <span id="year"></span> AJK STORE. All rights reserved.</div>
+</main>
+
+<nav class="bottomnav">
+  <button class="active" onclick="location.href='#home'"><b>⌂</b>Home</button>
+  <button onclick="location.href='#categories'"><b>▦</b>Categories</button>
+  <button onclick="openCart()"><b>🛒</b>Cart</button>
+  <button onclick="openAccount()"><b>♙</b>Account</button>
+  <button onclick="openAdmin()"><b>⚙</b>Admin</button>
+</nav>
+
+<div class="modalback" id="modalBack" onclick="backdropClose(event)">
+  <div class="modal"><div class="modalhead"><h2 id="modalTitle">Your Cart</h2><button class="close" onclick="closeModal()">×</button></div><div id="modalContent"></div></div>
+</div>
+
+<script>
+/* IMPORTANT: replace this with your WhatsApp number in international format,
+   digits only, e.g. 923001234567 (do not include + or spaces). */
+const WHATSAPP_NUMBER = "92XXXXXXXXXX";
+
+const starterProducts = [
+ {id:1,name:"Wireless Earbuds",category:"Accessories",price:2499,old:3100,emoji:"🎧",discount:"19% OFF"},
+ {id:2,name:"Smartphone",category:"Mobiles",price:34999,old:38999,emoji:"📱",discount:"10% OFF"},
+ {id:3,name:"Smart Watch",category:"Accessories",price:2499,old:3100,emoji:"⌚",discount:"19% OFF"},
+ {id:4,name:"Travel Backpack",category:"Fashion",price:2499,old:2950,emoji:"🎒",discount:"15% OFF"},
+ {id:5,name:"Gift Box",category:"Gifts",price:999,old:1299,emoji:"🎁",discount:"23% OFF"},
+ {id:6,name:"Home Organizer",category:"Home",price:1499,old:1799,emoji:"🏡",discount:"17% OFF"}
+];
+let products = JSON.parse(localStorage.getItem("ajk_products") || "null") || starterProducts;
+let cart = JSON.parse(localStorage.getItem("ajk_cart") || "[]");
+let activeCategory = "";
+const money = n => "Rs. " + Number(n).toLocaleString("en-PK");
+function save(){localStorage.setItem("ajk_products",JSON.stringify(products));localStorage.setItem("ajk_cart",JSON.stringify(cart));}
+function renderProducts(){
+ const q=(document.getElementById("search").value||"").toLowerCase();
+ const list=products.filter(p=>(!activeCategory||p.category===activeCategory)&&(`${p.name} ${p.category}`.toLowerCase().includes(q)));
+ document.getElementById("productGrid").innerHTML=list.length?list.map(p=>`
+ <article class="product"><span class="discount">${esc(p.discount||"DEAL")}</span><div class="product-img">${p.image?`<img src="${p.image}" alt="" style="max-width:90%;max-height:120px;object-fit:contain">`:p.emoji||"🛍️"}</div><div class="product-body"><h3>${esc(p.name)}</h3><div><span class="price">${money(p.price)}</span>${p.old?`<span class="old">${money(p.old)}</span>`:""}</div><button class="add" onclick="addToCart(${p.id})">🛒 Add to Cart</button></div></article>`).join(""):`<div class="empty">No products found. Try another search.</div>`;
+}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function chooseCategory(c){activeCategory=c;document.getElementById("products").scrollIntoView();renderProducts();}
+function clearCategory(){activeCategory="";document.getElementById("search").value="";renderProducts();}
+function addToCart(id){const p=products.find(x=>x.id===id);if(!p)return;const item=cart.find(x=>x.id===id);if(item)item.qty++;else cart.push({id,qty:1});save();updateCart();alert(p.name+" added to cart.");}
+function updateCart(){document.getElementById("cartCount").textContent=cart.reduce((n,x)=>n+x.qty,0);}
+function openModal(title,html){document.getElementById("modalTitle").textContent=title;document.getElementById("modalContent").innerHTML=html;document.getElementById("modalBack").classList.add("show");}
+function closeModal(){document.getElementById("modalBack").classList.remove("show");}
+function backdropClose(e){if(e.target.id==="modalBack")closeModal();}
+function openCart(){
+ const rows=cart.map(x=>{const p=products.find(y=>y.id===x.id);return p?`<div class="cartline"><div>${esc(p.name)} × ${x.qty}<br><b>${money(p.price*x.qty)}</b></div><button onclick="removeCart(${p.id})">Remove</button></div>`:""}).join("");
+ const total=cart.reduce((n,x)=>{const p=products.find(y=>y.id===x.id);return n+(p?p.price*x.qty:0)},0);
+ openModal("Your Shopping Cart",`${rows||'<p class="note">Your cart is empty. Add a product to get started.</p>'}<div class="total"><span>Total</span><span>${money(total)}</span></div>${cart.length?'<button class="formgrid" style="width:100%;border:0;background:#08752f;color:#fff;padding:13px;border-radius:10px;font-weight:900" onclick="checkout()">Checkout on WhatsApp</button>':""}`);
+}
+function removeCart(id){cart=cart.filter(x=>x.id!==id);save();updateCart();openCart();}
+function checkout(){
+ const lines=cart.map(x=>{const p=products.find(y=>y.id===x.id);return p?`${p.name} x ${x.qty} — ${money(p.price*x.qty)}`:""}).filter(Boolean);
+ const total=cart.reduce((n,x)=>{const p=products.find(y=>y.id===x.id);return n+(p?p.price*x.qty:0)},0);
+ const msg="Assalam-o-Alaikum, I want to place an order from AJK STORE:\\n"+lines.join("\\n")+"\\nTotal: "+money(total);
+ sendWhatsApp(msg);
+}
+function sendWhatsApp(message){
+ if(!/^92\d{10}$/.test(WHATSAPP_NUMBER)){alert("Please set your WhatsApp number in the WHATSAPP_NUMBER setting inside index.html first.");return;}
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
+}
+function orderWhatsApp(){sendWhatsApp("Assalam-o-Alaikum, I want to know more about AJK STORE products.");return false;}
+function openAccount(){openModal("Customer Account",'<p class="note">Customer account and order tracking can be connected in a later version. For now, contact the store through WhatsApp.</p><button class="formgrid" style="width:100%;border:0;background:#08752f;color:#fff;padding:12px;border-radius:10px;font-weight:900" onclick="closeModal();orderWhatsApp()">Contact Store</button>');}
+function openAdmin(){
+ openModal("Store Admin — Demo",`<p class="note">یہ سادہ ڈیمو ایڈمن پینل ہے۔ اس میں شامل پروڈکٹس اسی براؤزر میں محفوظ ہوں گی۔ حقیقی محفوظ Admin Login اور تمام صارفین کے لیے مشترکہ ڈیٹا کے لیے بعد میں database/backend درکار ہوگا۔</p>
+ <form class="formgrid" onsubmit="addProduct(event)">
+ <input id="pname" required placeholder="Product name">
+ <select id="pcat"><option>Mobiles</option><option>Accessories</option><option>Fashion</option><option>Home</option><option>Gifts</option></select>
+ <input id="pprice" required type="number" min="1" placeholder="Price (Rs.)">
+ <input id="pold" type="number" min="0" placeholder="Old price (optional)">
+ <input id="pemoji" placeholder="Emoji e.g. 🎧 (optional)">
+ <input id="pimage" type="file" accept="image/*">
+ <button type="submit">＋ Add Product</button></form>
+ <hr style="border:0;border-top:1px solid #e2ebe4;margin:16px 0"><b>Current products</b><div style="margin-top:8px">${products.map(p=>`<div class="cartline"><span>${esc(p.name)} — ${money(p.price)}</span><button onclick="deleteProduct(${p.id})">Delete</button></div>`).join("")}</div>`);
+}
+function addProduct(e){
+ e.preventDefault();const file=document.getElementById("pimage").files[0];
+ const saveProduct=image=>{products.unshift({id:Date.now(),name:document.getElementById("pname").value.trim(),category:document.getElementById("pcat").value,price:Number(document.getElementById("pprice").value),old:Number(document.getElementById("pold").value)||0,emoji:document.getElementById("pemoji").value||"🛍️",image,discount:"NEW"});save();renderProducts();openAdmin();};
+ if(file){const reader=new FileReader();reader.onload=()=>saveProduct(reader.result);reader.readAsDataURL(file);}else saveProduct("");
+}
+function deleteProduct(id){if(!confirm("Delete this product?"))return;products=products.filter(p=>p.id!==id);cart=cart.filter(x=>x.id!==id);save();renderProducts();updateCart();openAdmin();}
+document.getElementById("year").textContent=new Date().getFullYear();
+renderProduc
