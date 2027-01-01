@@ -96,8 +96,36 @@ function showCart(){show("cart");renderCart();}
 function addProduct(){
 let name=document.getElementById("pname").value.trim();
 let price=Number(document.getElementById("pprice").value);
-let image=document.getElementById("pimage").value.trim();
+let file=document.getElementById("pimage").files[0];
 let desc=document.getElementById("pdesc").value.trim();
+
+if(!name || price<=0 || !file){
+alert("Name, price and image required");
+return;
+}
+
+let reader=new FileReader();
+
+reader.onload=function(){
+products.push({
+name:name,
+price:price,
+image:reader.result,
+desc:desc
+});
+
+try{
+save();
+alert("Product added!");
+showStore();
+}catch(e){
+products.pop();
+alert("Image too large");
+}
+};
+
+reader.readAsDataURL(file);
+}
 
 if(!name||price<=0||!image){
 alert("Please enter product name, price and image URL");
