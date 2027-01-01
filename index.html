@@ -1,436 +1,55 @@
 <!DOCTYPE html>
 <html lang="ur">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#064b25">
-<title>AJK STORE — Shop Smart, Live Better</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071b16"><title>AJK STORE | کشمیر کی آن لائن شاپ</title>
 <style>
-:root{--green:#08752f;--deep:#043d20;--lime:#b7f35b;--gold:#ffd34e;--ink:#14251b;--muted:#64736a;--bg:#f3f7f3;--white:#fff;--line:#e2ebe4;--red:#e63737}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
-button,input,select{font:inherit}button{cursor:pointer}
-.topline{background:linear-gradient(90deg,#032d18,#08752f);color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:700;letter-spacing:.2px}
-.header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 3px 15px #0b3c1b12}
-.headrow{max-width:1100px;margin:auto;padding:12px 14px;display:flex;align-items:center;gap:12px}
-.brand{display:flex;align-items:center;gap:9px;min-width:0;flex:1}
-.brandmark{width:48px;height:45px;border-radius:12px;background:linear-gradient(145deg,#0b9a42,#03431f);display:grid;place-items:center;color:white;font-size:25px;box-shadow:0 4px 12px #08752f35}
-.brandname{font-size:clamp(23px,6vw,34px);line-height:.92;font-weight:1000;letter-spacing:-1.5px;color:#08752f}
-.brandname span{color:#101c15}.tagline{font-size:10px;font-weight:800;color:#4b5c50;margin-top:5px;letter-spacing:.35px}
-.cartbtn{border:0;background:#eff8f0;color:var(--deep);border-radius:13px;padding:10px 12px;font-weight:900;position:relative}
-.cartcount{background:#e33131;color:white;border-radius:20px;padding:2px 6px;font-size:10px;position:absolute;right:-5px;top:-6px}
-.searchrow{max-width:1100px;margin:auto;padding:0 14px 12px;display:flex;gap:7px}
-.searchrow input{min-width:0;flex:1;border:1px solid #dce8de;border-radius:24px;padding:12px 15px;background:#f9fcf9;outline:none}
-.searchrow input:focus{border-color:var(--green)}
-.searchrow button,.primary{border:0;background:linear-gradient(135deg,#0a8b3b,#045323);color:#fff;padding:0 18px;border-radius:24px;font-weight:800}
-.nav{max-width:1100px;margin:auto;padding:0 12px 10px;display:flex;gap:6px;overflow:auto}
-.nav a{white-space:nowrap;text-decoration:none;color:#294435;font-size:12px;font-weight:800;padding:8px 12px;border-radius:20px;background:#f1f7f1}
-.nav a:first-child{background:#e0f4e4;color:#08752f}
-main{max-width:1100px;margin:0 auto;padding:12px}
-.hero{min-height:230px;border-radius:20px;overflow:hidden;position:relative;background:linear-gradient(105deg,#042f1d 0%,#07572b 48%,#0a8a42 100%);color:#fff;display:flex;align-items:center;padding:22px;box-shadow:0 8px 22px #063d2024}
-.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,#b8ed7b55,transparent 27%),linear-gradient(135deg,transparent 40%,#ffffff0d 40%,transparent 72%)}
-.hero-copy{position:relative;z-index:2;max-width:68%}
-.eyebrow{color:#d8ff9b;font-size:11px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase}
-.hero h1{font-size:clamp(35px,9vw,66px);line-height:.9;margin:12px 0 8px;font-weight:1000;letter-spacing:-2px}
-.hero h1 span{color:var(--gold)}
-.hero p{font-size:13px;line-height:1.5;color:#e5f5e9;margin:10px 0 17px}
-.hero .primary{padding:12px 18px;border-radius:22px;background:var(--gold);color:#16331e}
-.flag-wrap{position:absolute;right:12px;top:22px;width:112px;transform:rotate(5deg);filter:drop-shadow(0 8px 8px #001c14aa)}
-.flag{height:67px;background:#08752f;border:2px solid #dce8dd;border-radius:2px;position:relative;overflow:hidden}
-.flag:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 8px,#fff 8px 12px)}
-.flag:after{content:"☾ ★";position:absolute;left:33px;top:15px;color:white;font-size:20px;letter-spacing:2px;text-shadow:0 1px 3px #00351b}
-.flagpole{position:absolute;left:-5px;top:-5px;width:4px;height:100px;background:#d8e1d9;border-radius:4px}
-.hero-stamp{position:absolute;right:14px;bottom:18px;border:1px solid #f5d45b;color:#ffe17a;border-radius:12px;padding:8px 10px;font-size:11px;font-weight:900;background:#001f16a8}
-.section{margin-top:20px}
-.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:0 2px 11px}
-.sectionhead h2{font-size:18px;margin:0;color:#123b23}
-.sectionhead a{font-size:12px;color:var(--green);font-weight:900;text-decoration:none}
-.categories{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
-.cat{background:#fff;border:1px solid #dceade;border-radius:14px;padding:12px 4px;text-align:center;color:#15532c;font-size:11px;font-weight:800;box-shadow:0 3px 10px #143d1a09}
-.cat b{display:block;font-size:24px;margin-bottom:5px}
-.offer{border-radius:18px;overflow:hidden;background:linear-gradient(110deg,#031f12,#075b2b 65%,#0b8c3e);color:#fff;padding:17px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative}
-.offer:after{content:"✦  ✧  ✦";position:absolute;right:8px;top:5px;color:#b7f35b55;font-size:24px}
-.offer small{color:#ffdf67;font-weight:900;text-transform:uppercase;letter-spacing:1px}
-.offer h2{font-size:clamp(25px,7vw,42px);line-height:.98;margin:7px 0}
-.offer h2 span{color:#ffdf37}
-.offer p{font-size:11px;color:#e4f3e8;margin:5px 0 12px}
-.offer button{border:0;border-radius:20px;background:#f04436;color:#fff;padding:10px 15px;font-weight:900}
-.gift{font-size:62px;filter:drop-shadow(0 5px 5px #001c12aa);z-index:1}
-.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.product{background:#fff;border:1px solid #e2eae3;border-radius:15px;overflow:hidden;box-shadow:0 3px 12px #183c1c0b;position:relative}
-.product-img{height:135px;background:linear-gradient(145deg,#f5f8f5,#e8f1e9);display:grid;place-items:center;font-size:65px}
-.product-body{padding:10px}
-.product h3{font-size:13px;margin:0 0 6px}
-.price{font-size:15px;color:#d52d2d;font-weight:1000}
-.old{font-size:10px;color:#8a958e;text-decoration:line-through;margin-left:5px}
-.discount{position:absolute;top:8px;right:8px;background:#08752f;color:white;border-radius:15px;padding:4px 7px;font-size:9px;font-weight:900}
-.add{width:100%;border:0;background:#08752f;color:#fff;border-radius:9px;padding:9px 5px;font-size:11px;font-weight:900;margin-top:9px}
-.empty{grid-column:1/-1;text-align:center;background:white;padding:25px;border-radius:14px;color:var(--muted)}
-.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 5px}
-.benefit{text-align:center;font-size:10px;font-weight:800;color:#31543b}
-.benefit b{display:block;font-size:21px;margin-bottom:4px}
-.whatsapp{margin:18px 0 12px;background:linear-gradient(100deg,#043c20,#08752f);border-radius:15px;padding:13px;color:#fff;display:flex;align-items:center;gap:12px;text-decoration:none;box-shadow:0 5px 15px #07572b22}
-.waicon{width:47px;height:47px;flex:0 0 47px;border-radius:50%;display:grid;place-items:center;background:#20c96b;color:#fff;font-size:27px;border:2px solid #fff}
-.whatsapp strong{display:block;font-size:14px}.whatsapp span{display:block;color:#ffe36d;font-size:17px;font-weight:1000;margin-top:3px}
-.footer{text-align:center;color:#758179;font-size:10px;padding:10px 10px 88px}
-.bottomnav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;border-top:1px solid #dce8de;display:flex;justify-content:space-around;padding:8px 3px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 15px #102d170c}
-.bottomnav button{border:0;background:none;color:#506156;font-size:10px;font-weight:800;min-width:0}
-.bottomnav b{display:block;font-size:19px;margin-bottom:2px}.bottomnav button.active{color:#08752f}
-.modalback{position:fixed;inset:0;background:#00180dcc;z-index:50;display:none;align-items:flex-end;justify-content:center;padding:12px}
-.modalback.show{display:flex}
-.modal{background:#fff;width:min(100%,520px);max-height:88vh;overflow:auto;border-radius:20px;padding:18px}
-.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
-.modalhead h2{margin:0;font-size:19px}.close{border:0;background:#eef4ef;border-radius:50%;width:34px;height:34px;font-size:20px}
-.cartline{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
-.cartline button{border:0;background:#ffeded;color:#b22;border-radius:7px;padding:4px 8px}
-.total{display:flex;justify-content:space-between;font-weight:1000;padding:14px 0}
-.formgrid{display:grid;gap:9px}.formgrid input,.formgrid select{width:100%;padding:11px;border:1px solid #dce8de;border-radius:10px}
-.formgrid button{padding:12px;border:0;border-radius:10px;background:var(--green);color:#fff;font-weight:900}
-.note{font-size:11px;color:#68766d;line-height:1.5}
-@media(min-width:650px){.products{grid-template-columns:repeat(4,minmax(0,1fr))}.product-img{height:170px}.hero{min-height:300px}.hero-copy{max-width:60%}.flag-wrap{width:155px}.flag{height:92px}.flag:after{font-size:28px;left:46px;top:20px}.categories{gap:12px}.cat{font-size:13px}.gift{font-size:85px}}
+:root{--bg:#071b16;--panel:#102820;--panel2:#15372c;--gold:#e7bd69;--mint:#9ad7b6;--text:#f4f5ef;--muted:#a9b9ae;--line:#2b493d;--red:#ff8278;--shadow:0 18px 55px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0,#234a39 0,transparent 30%),linear-gradient(145deg,#061711,#0b2119 55%,#081811);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.topline{background:#e7bd69;color:#17251b;text-align:center;padding:8px 12px;font-size:12px;font-weight:800;letter-spacing:.3px}.wrap{width:min(1160px,92%);margin:auto}.header{position:sticky;top:0;z-index:10;background:#071b16eF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none}.logo{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,#e8c477,#9b7131);color:#10251a;font-weight:1000;font-size:18px;box-shadow:0 7px 24px #d9ad5733}.brand strong{font-size:19px;letter-spacing:1px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px}.navlinks{display:flex;gap:20px;align-items:center}.navlinks a{color:#d4e0d7;text-decoration:none;font-size:13px}.navlinks a:hover{color:var(--gold)}.actions{display:flex;gap:8px}.btn{padding:11px 16px;border-radius:12px;background:var(--gold);color:#18251b;font-weight:850}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}.btn.small{padding:8px 11px;font-size:12px}.cartbtn{position:relative}.count{background:#e45e4f;color:white;border-radius:20px;padding:2px 7px;font-size:11px;margin-left:4px}.hero{padding:62px 0 44px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:36px}.eyebrow{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:14px 0}.hero h1 span{color:var(--gold)}.hero p{color:#b7c8bc;line-height:1.8;max-width:560px}.heroBtns{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0}.heroVisual{min-height:340px;border:1px solid #ffffff1a;border-radius:30px;background:linear-gradient(145deg,#183e30,#0b2119);box-shadow:var(--shadow);position:relative;overflow:hidden;display:grid;place-items:center}.heroVisual:before,.heroVisual:after{content:"";position:absolute;border:1px solid #d7b76655;border-radius:50%;width:280px;height:280px}.heroVisual:after{width:370px;height:370px}.mountain{font-size:100px;filter:drop-shadow(0 10px 12px #0007);z-index:1}.heroTag{position:absolute;bottom:22px;background:#061711bb;border:1px solid #ffffff20;padding:12px 18px;border-radius:14px;color:var(--gold);font-weight:800;z-index:2}.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px auto 55px}.trust div{background:#10281f;border:1px solid var(--line);padding:17px;border-radius:17px}.trust b{display:block;margin:5px 0;font-size:13px}.trust small{color:var(--muted)}.section{padding:30px 0 55px}.sectionHead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}.sectionHead h2{font-size:28px;margin:6px 0}.muted{color:var(--muted)}.categoryGrid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.cat{padding:18px 10px;text-align:center;border:1px solid var(--line);background:linear-gradient(145deg,#17382b,#0d251b);border-radius:17px;color:var(--text);cursor:pointer}.cat span{font-size:28px;display:block;margin-bottom:8px}.cat b{font-size:12px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.field{background:#081b14;border:1px solid var(--line);color:var(--text);padding:12px 13px;border-radius:11px;min-width:0;outline:none}.field:focus{border-color:var(--gold)}.toolbar input{flex:1;min-width:190px}.toolbar select{min-width:150px}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{background:linear-gradient(155deg,#17372b,#0b2119);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.2s}.product:hover{transform:translateY(-4px);border-color:#927947}.pimg{height:190px;background:linear-gradient(135deg,#244b39,#0c2118);display:grid;place-items:center;overflow:hidden}.pimg img{width:100%;height:100%;object-fit:cover}.pemoji{font-size:65px}.pbody{padding:16px}.pill{display:inline-block;font-size:10px;color:var(--gold);border:1px solid #8e7443;padding:4px 8px;border-radius:20px}.pbody h3{font-size:16px;margin:10px 0 5px}.price{font-size:18px;color:var(--gold);font-weight:900}.pfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:13px}.stars{color:#f1c66b;letter-spacing:1px}.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{padding:22px;border:1px solid var(--line);border-radius:18px;background:#10281f}.step i{font-style:normal;color:var(--gold);font-size:24px}.step h3{font-size:15px}.step p{font-size:13px;color:var(--muted);line-height:1.7}.delivery{background:linear-gradient(110deg,#173c2d,#0b2119);border:1px solid #80683c;border-radius:24px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}.delivery h2{margin:6px 0}.delivery p{color:var(--muted);margin-bottom:0}.panel{background:#10271e;border:1px solid var(--line);border-radius:20px;padding:20px}.ratingBox{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.rateStars button{font-size:27px;background:none;color:#65776a;padding:2px}.rateStars button.on{color:#f1c66b}.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.review{padding:15px;background:#0b2119;border:1px solid var(--line);border-radius:14px}.review p{font-size:13px;color:#c5d1c8}.footer{border-top:1px solid var(--line);padding:35px 0 90px;margin-top:35px;color:var(--muted)}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}.footgrid h3{color:var(--text)}.footgrid a{display:block;color:var(--muted);text-decoration:none;margin:8px 0;font-size:13px}.bottom{display:none}.modal{position:fixed;inset:0;background:#0009;z-index:30;display:none;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}.modalBox{width:min(650px,100%);max-height:90vh;overflow:auto;background:#10271e;border:1px solid #45604e;border-radius:22px;padding:22px;box-shadow:var(--shadow)}.modalTop{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.close{background:#203d2e;color:white;border-radius:9px;padding:7px 11px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.formgrid .wide{grid-column:1/-1}.formgrid label{display:grid;gap:6px;font-size:12px;color:#b9c9bd}.formgrid input,.formgrid select,.formgrid textarea{width:100%}.cartrow{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.cartrow small{color:var(--muted)}.adminTabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.adminTabs button{background:#1a3a2c;color:#dce8df;border:1px solid var(--line);padding:8px 12px;border-radius:9px}.adminTabs button.active{background:var(--gold);color:#17251b}.adminList{display:grid;gap:9px}.adminItem{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#0b2119;padding:12px;border-radius:12px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--gold);color:#17251b;padding:12px 18px;border-radius:12px;font-weight:800;z-index:60;display:none}.toast.show{display:block}.videoBox{background:#0b2119;border:1px dashed #617d69;border-radius:17px;padding:25px;text-align:center}.empty{text-align:center;padding:30px;color:var(--muted)}@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:38px}.heroVisual{min-height:240px}.trust{grid-template-columns:repeat(2,1fr)}.categoryGrid{grid-template-columns:repeat(3,1fr)}.products{grid-template-columns:repeat(2,1fr)}.reviews{grid-template-columns:1fr}.footgrid{grid-template-columns:1fr 1fr}.bottom{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:15;background:#071b16f5;border-top:1px solid var(--line);justify-content:space-around;padding:9px 4px calc(9px + env(safe-area-inset-bottom))}.bottom button{background:none;color:#dbe8de;font-size:11px}.bottom span{display:block;font-size:18px}.delivery{align-items:flex-start;flex-direction:column}}@media(max-width:480px){.brand strong{font-size:16px}.actions .ghost{display:none}.products{gap:10px}.pimg{height:135px}.pbody{padding:12px}.pbody h3{font-size:13px}.price{font-size:15px}.pfoot{align-items:flex-start;flex-direction:column}.formgrid{grid-template-columns:1fr}.formgrid .wide{grid-column:auto}.hero h1{font-size:42px}.footgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="topline">📣 Welcome to AJK STORE · Shop Smart, Live Better!　 |　 🚚 Delivery across Pakistan</div>
-<header class="header">
-  <div class="headrow">
-    <div class="brand">
-      <div class="brandmark">🛍</div>
-      <div><div class="brandname">AJK <span>STORE</span></div><div class="tagline">SHOP SMART, LIVE BETTER</div></div>
-    </div>
-    <button class="cartbtn" onclick="openCart()">🛒 Cart <span class="cartcount" id="cartCount">0</span></button>
-  </div>
-  <div class="searchrow"><input id="search" placeholder="Search products..." oninput="renderProducts()"><button onclick="renderProducts()">Search</button></div>
-  <nav class="nav"><a href="#home">Home</a><a href="#categories">Categories</a><a href="#offers">Offers</a><a href="#products">Products</a><a href="#contact">Contact</a></nav>
-</header>
-<main id="home">
-  <section class="hero">
-    <div class="flag-wrap"><div class="flag"></div><div class="flagpole"></div></div>
-    <div class="hero-copy">
-      <div class="eyebrow">Proud to be Kashmiri</div>
-      <h1>AJK <span>STORE</span></h1>
-      <p>Discover great products, enjoy special prices and shop with confidence.</p>
-      <button class="primary" onclick="document.getElementById('products').scrollIntoView()">Shop Now →</button>
-    </div>
-    <div class="hero-stamp">KASHMIR · OUR PRIDE</div>
-  </section>
-
-  <section class="section" id="categories">
-    <div class="sectionhead"><h2>Shop by Category</h2><a href="#products">View products →</a></div>
-    <div class="categories">
-      <button class="cat" onclick="chooseCategory('Mobiles')"><b>📱</b>Mobiles</button>
-      <button class="cat" onclick="chooseCategory('Accessories')"><b>🎧</b>Accessories</button>
-      <button class="cat" onclick="chooseCategory('Fashion')"><b>👕</b>Fashion</button>
-      <button class="cat" onclick="chooseCategory('Home')"><b>🏠</b>Home</button>
-      <button class="cat" onclick="chooseCategory('Gifts')"><b>🎁</b>Gifts</button>
-    </div>
-  </section>
-
-  <section class="section offer" id="offers">
-    <div><small>✦ Special offer ✦</small><h2>1 Ka Sath<br><span>1 FREE!</span></h2><p>Check the latest deals at AJK STORE.</p><button onclick="document.getElementById('products').scrollIntoView()">Shop Offers →</button></div>
-    <div class="gift">🎁</div>
-  </section>
-
-  <section class="section" id="products">
-    <div class="sectionhead"><h2>🔥 Featured Products</h2><a href="#products" onclick="clearCategory()">View all →</a></div>
-    <div class="products" id="productGrid"></div>
-  </section>
-
-  <section class="section benefits">
-    <div class="benefit"><b>🛡️</b>Secure Orders</div>
-    <div class="benefit"><b>🚚</b>Delivery</div>
-    <div class="benefit"><b>🎧</b>Customer Support</div>
-    <div class="benefit"><b>↩️</b>Easy Returns</div>
-  </section>
-
-  <a class="whatsapp" id="waLink" href="#" onclick="return orderWhatsApp()">
-    <div class="waicon">☎</div><div><strong>Order on WhatsApp</strong><span id="waNumber">+92 YOUR NUMBER</span></div>
-  </a>
-  <div class="footer">AJK STORE · Shop Smart, Live Better<br>© <span id="year"></span> AJK STORE. All rights reserved.</div>
+<div class="topline">🚚 آزاد کشمیر کے مختلف علاقوں میں ڈیلیوری دستیاب • AJK STORE — SHOP SMART, LIVE BETTER</div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#"><div class="logo">AJK</div><div><strong>AJK STORE</strong><small>KASHMIR • ONLINE SHOPPING</small></div></a>
+<nav class="navlinks"><a href="#home">Home</a><a href="#categories">Categories</a><a href="#shop">Shop</a><a href="#videos">Videos</a><a href="#delivery">Delivery</a><a href="#contact">Contact</a></nav>
+<div class="actions"><button class="btn ghost small" onclick="openTrack()">Track Order</button><button class="btn small cartbtn" onclick="openCart()">🛒 Cart <span id="cartCount" class="count">0</span></button></div>
+</div></header>
+<main class="wrap">
+<section class="hero" id="home"><div><div class="eyebrow">✦ Welcome to AJK Store</div><h1>کشمیر کی اپنی<br><span>آن لائن شاپ</span></h1><p>موبائل ایکسیسریز، گیجٹس اور روزمرہ کی پسندیدہ چیزیں ایک ہی جگہ۔ اپنی پسند کی پروڈکٹ منتخب کریں، کارٹ میں شامل کریں اور آسانی سے آرڈر بھیجیں۔</p><div class="heroBtns"><button class="btn" onclick="document.querySelector('#shop').scrollIntoView()">Shop Now →</button><button class="btn ghost" onclick="document.querySelector('#delivery').scrollIntoView()">Delivery Details</button></div><div class="muted" style="font-size:12px">✦ آسان آرڈر &nbsp; ✦ کسٹمر سپورٹ &nbsp; ✦ کشمیر فوکسڈ اسٹور</div></div><div class="heroVisual"><div class="mountain">🏔️</div><div class="heroTag">AJK • AZAD KASHMIR</div></div></section>
+<div class="trust"><div>🚚<b>کشمیر میں ڈیلیوری</b><small>علاقے کے مطابق چارجز</small></div><div>🛍️<b>آسان شاپنگ</b><small>کارٹ اور چیک آؤٹ</small></div><div>🧾<b>آرڈر انوائس</b><small>ریکارڈ اور پرنٹ</small></div><div>💬<b>کسٹمر سپورٹ</b><small>رابطے کی سہولت</small></div></div>
+<section class="section" id="categories"><div class="sectionHead"><div><div class="eyebrow">Browse collections</div><h2>Shop by Category</h2><div class="muted">اپنی پسند کی کیٹیگری منتخب کریں</div></div></div><div class="categoryGrid" id="categoryGrid"></div></section>
+<section class="section" id="shop"><div class="sectionHead"><div><div class="eyebrow">AJK STORE COLLECTION</div><h2>Featured Products</h2><div class="muted">اپنی پسند کی چیز تلاش کریں</div></div><button class="btn ghost small" onclick="openTrack()">Track Order</button></div><div class="toolbar"><input class="field" id="search" placeholder="🔎 پروڈکٹ تلاش کریں..." oninput="renderProducts()"><select class="field" id="filter" onchange="renderProducts()"><option value="All">All Categories</option></select></div><div class="products" id="products"></div></section>
+<section class="section" id="videos"><div class="sectionHead"><div><div class="eyebrow">Watch & discover</div><h2>Store Videos</h2><div class="muted">پروڈکٹس کی ویڈیوز اور نئی آمد</div></div></div><div class="videoBox"><div style="font-size:36px">▶️</div><h3>AJK STORE Video Showcase</h3><p class="muted">ایڈمن پینل سے اپنی ویڈیو کا لنک شامل کریں۔ یہاں آپ کی پروڈکٹ ویڈیوز دکھائی جائیں گی۔</p><div id="videoArea" class="muted">ابھی کوئی ویڈیو شامل نہیں کی گئی۔</div></div></section>
+<section class="section" id="delivery"><div class="delivery"><div><div class="eyebrow">Doorstep delivery</div><h2>🚚 پورے آزاد کشمیر میں ڈیلیوری</h2><p>میرپور، کوٹلی، بھمبر، مظفرآباد، راولاکوٹ اور دیگر علاقوں کے لیے آرڈر کی درخواست بھیجیں۔ دستیابی اور چارجز کی تصدیق اسٹور کرے گا۔</p></div><button class="btn" onclick="openCheckout()">Order Now →</button></div></section>
+<section class="section"><div class="sectionHead"><div><div class="eyebrow">Customer feedback</div><h2>آپ کی رائے ہمارے لیے اہم ہے</h2><div class="muted">AJK STORE کو اپنی ریٹنگ دیں</div></div></div><div class="panel"><div class="ratingBox"><div><div class="stars" id="avgStars">☆☆☆☆☆</div><strong id="avgRating">0.0 / 5</strong><div class="muted" id="ratingCount">ابھی کوئی ریٹنگ نہیں</div></div><div><div class="rateStars" id="rateStars"></div><input id="reviewName" class="field" placeholder="آپ کا نام" style="margin-top:8px;width:170px"><input id="reviewText" class="field" placeholder="اپنی رائے لکھیں" style="margin-top:8px;width:min(300px,100%)"><button class="btn small" onclick="submitReview()">Submit Rating</button></div></div><div class="reviews" id="reviews"></div></div></section>
+<section class="section" id="contact"><div class="sectionHead"><div><div class="eyebrow">We are here to help</div><h2>Contact AJK STORE</h2><div class="muted">آرڈر یا پروڈکٹ کے بارے میں رابطہ کریں</div></div></div><div class="panel"><p>WhatsApp نمبر اور سوشل میڈیا لنکس ایڈمن پینل سے سیٹ کیے جا سکتے ہیں۔</p><button class="btn" onclick="contactWhatsApp()">💬 WhatsApp Support</button></div></section>
 </main>
-
-<nav class="bottomnav">
-  <button class="active" onclick="location.href='#home'"><b>⌂</b>Home</button>
-  <button onclick="location.href='#categories'"><b>▦</b>Categories</button>
-  <button onclick="openCart()"><b>🛒</b>Cart</button>
-  <button onclick="openAccount()"><b>♙</b>Account</button>
-  <button onclick="openAdmin()"><b>⚙</b>Admin</button>
-</nav>
-
-<div class="modalback" id="modalBack" onclick="backdropClose(event)">
-  <div class="modal"><div class="modalhead"><h2 id="modalTitle">Your Cart</h2><button class="close" onclick="closeModal()">×</button></div><div id="modalContent"></div></div>
-</div>
-
+<footer class="footer"><div class="wrap footgrid"><div><div class="brand"><div class="logo">AJK</div><div><strong>AJK STORE</strong><small>KASHMIR ONLINE STORE</small></div></div><p>آپ کی پسند، ہماری ترجیح۔ کشمیر میں آسان آن لائن شاپنگ۔</p></div><div><h3>SHOP</h3><a href="#shop">Products</a><a href="#categories">Categories</a><a href="#videos">Videos</a></div><div><h3>SUPPORT</h3><a href="#delivery">Delivery Information</a><a href="#" onclick="openTrack()">Track Order</a><a href="#" onclick="openAdmin()">Admin Panel</a></div></div><div class="wrap muted" style="border-top:1px solid var(--line);margin-top:25px;padding-top:18px;font-size:12px">© <span id="year"></span> AJK STORE. All rights reserved.</div></footer>
+<div class="bottom"><button onclick="location.href='#home'"><span>⌂</span>Home</button><button onclick="location.href='#categories'"><span>▦</span>Categories</button><button onclick="openCart()"><span>🛒</span>Cart</button><button onclick="openTrack()"><span>📦</span>Track</button><button onclick="openAdmin()"><span>⚙️</span>Admin</button></div>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modalBox"><div class="modalTop"><h2 id="modalTitle" style="margin:0">AJK STORE</h2><button class="close" onclick="closeModal()">✕</button></div><div id="modalContent"></div></div></div><div class="toast" id="toast"></div>
 <script>
-/* IMPORTANT: replace this with your WhatsApp number in international format,
-   digits only, e.g. 923001234567 (do not include + or spaces). */
-const WHATSAPP_NUMBER = "92XXXXXXXXXX";
-
-const starterProducts = [
- {id:1,name:"Wireless Earbuds",category:"Accessories",price:2499,old:3100,emoji:"🎧",discount:"19% OFF"},
- {id:2,name:"Smartphone",category:"Mobiles",price:34999,old:38999,emoji:"📱",discount:"10% OFF"},
- {id:3,name:"Smart Watch",category:"Accessories",price:2499,old:3100,emoji:"⌚",discount:"19% OFF"},
- {id:4,name:"Travel Backpack",category:"Fashion",price:2499,old:2950,emoji:"🎒",discount:"15% OFF"},
- {id:5,name:"Gift Box",category:"Gifts",price:999,old:1299,emoji:"🎁",discount:"23% OFF"},
- {id:6,name:"Home Organizer",category:"Home",price:1499,old:1799,emoji:"🏡",discount:"17% OFF"}
-];
-let products = JSON.parse(localStorage.getItem("ajk_products") || "null") || starterProducts;
-let cart = JSON.parse(localStorage.getItem("ajk_cart") || "[]");
-let activeCategory = "";
-const money = n => "Rs. " + Number(n).toLocaleString("en-PK");
-function save(){localStorage.setItem("ajk_products",JSON.stringify(products));localStorage.setItem("ajk_cart",JSON.stringify(cart));}
-function renderProducts(){
- const q=(document.getElementById("search").value||"").toLowerCase();
- const list=products.filter(p=>(!activeCategory||p.category===activeCategory)&&(`${p.name} ${p.category}`.toLowerCase().includes(q)));
- document.getElementById("productGrid").innerHTML=list.length?list.map(p=>`
- <article class="product"><span class="discount">${esc(p.discount||"DEAL")}</span><div class="product-img">${p.image?`<img src="${p.image}" alt="" style="max-width:90%;max-height:120px;object-fit:contain">`:p.emoji||"🛍️"}</div><div class="product-body"><h3>${esc(p.name)}</h3><div><span class="price">${money(p.price)}</span>${p.old?`<span class="old">${money(p.old)}</span>`:""}</div><button class="add" onclick="addToCart(${p.id})">🛒 Add to Cart</button></div></article>`).join(""):`<div class="empty">No products found. Try another search.</div>`;
-}
-function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function chooseCategory(c){activeCategory=c;document.getElementById("products").scrollIntoView();renderProducts();}
-function clearCategory(){activeCategory="";document.getElementById("search").value="";renderProducts();}
-function addToCart(id){const p=products.find(x=>x.id===id);if(!p)return;const item=cart.find(x=>x.id===id);if(item)item.qty++;else cart.push({id,qty:1});save();updateCart();alert(p.name+" added to cart.");}
-function updateCart(){document.getElementById("cartCount").textContent=cart.reduce((n,x)=>n+x.qty,0);}
-function openModal(title,html){document.getElementById("modalTitle").textContent=title;document.getElementById("modalContent").innerHTML=html;document.getElementById("modalBack").classList.add("show");}
-function closeModal(){document.getElementById("modalBack").classList.remove("show");}
-function backdropClose(e){if(e.target.id==="modalBack")closeModal();}
-function openCart(){
- const rows=cart.map(x=>{const p=products.find(y=>y.id===x.id);return p?`<div class="cartline"><div>${esc(p.name)} × ${x.qty}<br><b>${money(p.price*x.qty)}</b></div><button onclick="removeCart(${p.id})">Remove</button></div>`:""}).join("");
- const total=cart.reduce((n,x)=>{const p=products.find(y=>y.id===x.id);return n+(p?p.price*x.qty:0)},0);
- openModal("Your Shopping Cart",`${rows||'<p class="note">Your cart is empty. Add a product to get started.</p>'}<div class="total"><span>Total</span><span>${money(total)}</span></div>${cart.length?'<button class="formgrid" style="width:100%;border:0;background:#08752f;color:#fff;padding:13px;border-radius:10px;font-weight:900" onclick="checkout()">Checkout on WhatsApp</button>':""}`);
-}
-function removeCart(id){cart=cart.filter(x=>x.id!==id);save();updateCart();openCart();}
-function checkout(){
- const lines=cart.map(x=>{const p=products.find(y=>y.id===x.id);return p?`${p.name} x ${x.qty} — ${money(p.price*x.qty)}`:""}).filter(Boolean);
- const total=cart.reduce((n,x)=>{const p=products.find(y=>y.id===x.id);return n+(p?p.price*x.qty:0)},0);
- const msg="Assalam-o-Alaikum, I want to place an order from AJK STORE:\\n"+lines.join("\\n")+"\\nTotal: "+money(total);
- sendWhatsApp(msg);
-}
-function sendWhatsApp(message){
- if(!/^92\d{10}$/.test(WHATSAPP_NUMBER)){alert("Please set your WhatsApp number in the WHATSAPP_NUMBER setting inside index.html first.");return;}
- window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
-}
-function orderWhatsApp(){sendWhatsApp("Assalam-o-Alaikum, I want to know more about AJK STORE products.");return false;}
-function openAccount(){openModal("Customer Account",'<p class="note">Customer account and order tracking can be connected in a later version. For now, contact the store through WhatsApp.</p><button class="formgrid" style="width:100%;border:0;background:#08752f;color:#fff;padding:12px;border-radius:10px;font-weight:900" onclick="closeModal();orderWhatsApp()">Contact Store</button>');}
-function openAdmin(){
- openModal("Store Admin — Demo",`<p class="note">یہ سادہ ڈیمو ایڈمن پینل ہے۔ اس میں شامل پروڈکٹس اسی براؤزر میں محفوظ ہوں گی۔ حقیقی محفوظ Admin Login اور تمام صارفین کے لیے مشترکہ ڈیٹا کے لیے بعد میں database/backend درکار ہوگا۔</p>
- <form class="formgrid" onsubmit="addProduct(event)">
- <input id="pname" required placeholder="Product name">
- <select id="pcat"><option>Mobiles</option><option>Accessories</option><option>Fashion</option><option>Home</option><option>Gifts</option></select>
- <input id="pprice" required type="number" min="1" placeholder="Price (Rs.)">
- <input id="pold" type="number" min="0" placeholder="Old price (optional)">
- <input id="pemoji" placeholder="Emoji e.g. 🎧 (optional)">
- <input id="pimage" type="file" accept="image/*">
- <button type="submit">＋ Add Product</button></form>
- <hr style="border:0;border-top:1px solid #e2ebe4;margin:16px 0"><b>Current products</b><div style="margin-top:8px">${products.map(p=>`<div class="cartline"><span>${esc(p.name)} — ${money(p.price)}</span><button onclick="deleteProduct(${p.id})">Delete</button></div>`).join("")}</div>`);
-}
-function addProduct(e){
- e.preventDefault();const file=document.getElementById("pimage").files[0];
- const saveProduct=image=>{products.unshift({id:Date.now(),name:document.getElementById("pname").value.trim(),category:document.getElementById("pcat").value,price:Number(document.getElementById("pprice").value),old:Number(document.getElementById("pold").value)||0,emoji:document.getElementById("pemoji").value||"🛍️",image,discount:"NEW"});save();renderProducts();openAdmin();};
- if(file){const reader=new FileReader();reader.onload=()=>saveProduct(reader.result);reader.readAsDataURL(file);}else saveProduct("");
-}
-function deleteProduct(id){if(!confirm("Delete this product?"))return;products=products.filter(p=>p.id!==id);cart=cart.filter(x=>x.id!==id);save();renderProducts();updateCart();openAdmin();}
-document.getElementById("year").textContent=new Date().getFullYear();
-renderProduc
-
-  <!DOCTYPE html>
-<html lang="ur">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#064b25">
-<title>AJK STORE — Shop Smart, Live Better</title>
-<style>
-:root{--green:#08752f;--deep:#043d20;--lime:#b7f35b;--gold:#ffd34e;--ink:#14251b;--muted:#64736a;--bg:#f3f7f3;--white:#fff;--line:#e2ebe4;--red:#e63737}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
-button,input,select{font:inherit}button{cursor:pointer}
-.topline{background:linear-gradient(90deg,#032d18,#08752f);color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:700;letter-spacing:.2px}
-.header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 3px 15px #0b3c1b12}
-.headrow{max-width:1100px;margin:auto;padding:12px 14px;display:flex;align-items:center;gap:12px}
-.brand{display:flex;align-items:center;gap:9px;min-width:0;flex:1}
-.brandmark{width:48px;height:45px;border-radius:12px;background:linear-gradient(145deg,#0b9a42,#03431f);display:grid;place-items:center;color:white;font-size:25px;box-shadow:0 4px 12px #08752f35}
-.brandname{font-size:clamp(23px,6vw,34px);line-height:.92;font-weight:1000;letter-spacing:-1.5px;color:#08752f}
-.brandname span{color:#101c15}.tagline{font-size:10px;font-weight:800;color:#4b5c50;margin-top:5px;letter-spacing:.35px}
-.cartbtn{border:0;background:#eff8f0;color:var(--deep);border-radius:13px;padding:10px 12px;font-weight:900;position:relative}
-.cartcount{background:#e33131;color:white;border-radius:20px;padding:2px 6px;font-size:10px;position:absolute;right:-5px;top:-6px}
-.searchrow{max-width:1100px;margin:auto;padding:0 14px 12px;display:flex;gap:7px}
-.searchrow input{min-width:0;flex:1;border:1px solid #dce8de;border-radius:24px;padding:12px 15px;background:#f9fcf9;outline:none}
-.searchrow input:focus{border-color:var(--green)}
-.searchrow button,.primary{border:0;background:linear-gradient(135deg,#0a8b3b,#045323);color:#fff;padding:0 18px;border-radius:24px;font-weight:800}
-.nav{max-width:1100px;margin:auto;padding:0 12px 10px;display:flex;gap:6px;overflow:auto}
-.nav a{white-space:nowrap;text-decoration:none;color:#294435;font-size:12px;font-weight:800;padding:8px 12px;border-radius:20px;background:#f1f7f1}
-.nav a:first-child{background:#e0f4e4;color:#08752f}
-main{max-width:1100px;margin:0 auto;padding:12px}
-.hero{min-height:230px;border-radius:20px;overflow:hidden;position:relative;background:linear-gradient(105deg,#042f1d 0%,#07572b 48%,#0a8a42 100%);color:#fff;display:flex;align-items:center;padding:22px;box-shadow:0 8px 22px #063d2024}
-.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,#b8ed7b55,transparent 27%),linear-gradient(135deg,transparent 40%,#ffffff0d 40%,transparent 72%)}
-.hero-copy{position:relative;z-index:2;max-width:68%}
-.eyebrow{color:#d8ff9b;font-size:11px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase}
-.hero h1{font-size:clamp(35px,9vw,66px);line-height:.9;margin:12px 0 8px;font-weight:1000;letter-spacing:-2px}
-.hero h1 span{color:var(--gold)}
-.hero p{font-size:13px;line-height:1.5;color:#e5f5e9;margin:10px 0 17px}
-.hero .primary{padding:12px 18px;border-radius:22px;background:var(--gold);color:#16331e}
-.flag-wrap{position:absolute;right:12px;top:22px;width:112px;transform:rotate(5deg);filter:drop-shadow(0 8px 8px #001c14aa)}
-.flag{height:67px;background:#08752f;border:2px solid #dce8dd;border-radius:2px;position:relative;overflow:hidden}
-.flag:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 8px,#fff 8px 12px)}
-.flag:after{content:"☾ ★";position:absolute;left:33px;top:15px;color:white;font-size:20px;letter-spacing:2px;text-shadow:0 1px 3px #00351b}
-.flagpole{position:absolute;left:-5px;top:-5px;width:4px;height:100px;background:#d8e1d9;border-radius:4px}
-.hero-stamp{position:absolute;right:14px;bottom:18px;border:1px solid #f5d45b;color:#ffe17a;border-radius:12px;padding:8px 10px;font-size:11px;font-weight:900;background:#001f16a8}
-.section{margin-top:20px}
-.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:0 2px 11px}
-.sectionhead h2{font-size:18px;margin:0;color:#123b23}
-.sectionhead a{font-size:12px;color:var(--green);font-weight:900;text-decoration:none}
-.category-list{display:grid;grid-template-columns:1fr;gap:8px}
-.category-row{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:8px 12px;border:1px solid #dceade;border-radius:14px;background:#fff;color:#163b24;text-align:left;box-shadow:0 3px 10px #143d1a09}
-.category-row .cat-icon{width:42px;height:42px;flex:0 0 42px;border-radius:11px;background:#e9f7ec;display:grid;place-items:center;font-size:24px}
-.category-row .cat-copy{flex:1;min-width:0}.category-row strong{display:block;font-size:14px}.category-row small{display:block;color:#748178;font-size:10px;margin-top:3px}.category-row .cat-arrow{width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:#075b2b;color:white;font-size:18px;font-weight:900}
-.category-row:active{background:#eff9f0;border-color:#0a8b3b}
-.offer{border-radius:18px;overflow:hidden;background:linear-gradient(110deg,#031f12,#075b2b 65%,#0b8c3e);color:#fff;padding:17px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative}
-.offer:after{content:"✦  ✧  ✦";position:absolute;right:8px;top:5px;color:#b7f35b55;font-size:24px}
-.offer small{color:#ffdf67;font-weight:900;text-transform:uppercase;letter-spacing:1px}
-.offer h2{font-size:clamp(25px,7vw,42px);line-height:.98;margin:7px 0}
-.offer h2 span{color:#ffdf37}
-.offer p{font-size:11px;color:#e4f3e8;margin:5px 0 12px}
-.offer button{border:0;border-radius:20px;background:#f04436;color:#fff;padding:10px 15px;font-weight:900}
-.gift{font-size:62px;filter:drop-shadow(0 5px 5px #001c12aa);z-index:1}
-.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.product{background:#fff;border:1px solid #e2eae3;border-radius:15px;overflow:hidden;box-shadow:0 3px 12px #183c1c0b;position:relative}
-.product-img{height:135px;background:linear-gradient(145deg,#f5f8f5,#e8f1e9);display:grid;place-items:center;font-size:65px}
-.product-body{padding:10px}
-.product h3{font-size:13px;margin:0 0 6px}
-.price{font-size:15px;color:#d52d2d;font-weight:1000}
-.old{font-size:10px;color:#8a958e;text-decoration:line-through;margin-left:5px}
-.discount{position:absolute;top:8px;right:8px;background:#08752f;color:white;border-radius:15px;padding:4px 7px;font-size:9px;font-weight:900}
-.add{width:100%;border:0;background:#08752f;color:#fff;border-radius:9px;padding:9px 5px;font-size:11px;font-weight:900;margin-top:9px}
-.empty{grid-column:1/-1;text-align:center;background:white;padding:25px;border-radius:14px;color:var(--muted)}
-.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 5px}
-.benefit{text-align:center;font-size:10px;font-weight:800;color:#31543b}
-.benefit b{display:block;font-size:21px;margin-bottom:4px}
-.whatsapp{margin:18px 0 12px;background:linear-gradient(100deg,#043c20,#08752f);border-radius:15px;padding:13px;color:#fff;display:flex;align-items:center;gap:12px;text-decoration:none;box-shadow:0 5px 15px #07572b22}
-.waicon{width:47px;height:47px;flex:0 0 47px;border-radius:50%;display:grid;place-items:center;background:#20c96b;color:#fff;font-size:27px;border:2px solid #fff}
-.whatsapp strong{display:block;font-size:14px}.whatsapp span{display:block;color:#ffe36d;font-size:17px;font-weight:1000;margin-top:3px}
-.footer{text-align:center;color:#758179;font-size:10px;padding:10px 10px 88px}
-.bottomnav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;border-top:1px solid #dce8de;display:flex;justify-content:space-around;padding:8px 3px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 15px #102d170c}
-.bottomnav button{border:0;background:none;color:#506156;font-size:10px;font-weight:800;min-width:0}
-.bottomnav b{display:block;font-size:19px;margin-bottom:2px}.bottomnav button.active{color:#08752f}
-.modalback{position:fixed;inset:0;background:#00180dcc;z-index:50;display:none;align-items:flex-end;justify-content:center;padding:12px}
-.modalback.show{display:flex}
-.modal{background:#fff;width:min(100%,520px);max-height:88vh;overflow:auto;border-radius:20px;padding:18px}
-.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
-.modalhead h2{margin:0;font-size:19px}.close{border:0;background:#eef4ef;border-radius:50%;width:34px;height:34px;font-size:20px}
-.cartline{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
-.cartline button{border:0;background:#ffeded;color:#b22;border-radius:7px;padding:4px 8px}
-.total{display:flex;justify-content:space-between;font-weight:1000;padding:14px 0}
-.formgrid{display:grid;gap:9px}.formgrid input,.formgrid select{width:100%;padding:11px;border:1px solid #dce8de;border-radius:10px}
-.formgrid button{padding:12px;border:0;border-radius:10px;background:var(--green);color:#fff;font-weight:900}
-.note{font-size:11px;color:#68766d;line-height:1.5}
-@media(min-width:650px){.products{grid-template-columns:repeat(4,minmax(0,1fr))}.product-img{height:170px}.hero{min-height:300px}.hero-copy{max-width:60%}.flag-wrap{width:155px}.flag{height:92px}.flag:after{font-size:28px;left:46px;top:20px}.category-row{min-height:68px}.category-row strong{font-size:15px}.gift{font-size:85px}}
-</style>
-</head>
-<body>
-<div class="topline">📣 Welcome to AJK STORE · Shop Smart, Live Better!　 |　 🚚 Delivery across Pakistan</div>
-<header class="header">
-  <div class="headrow">
-    <div class="brand">
-      <div class="brandmark">🛍</div>
-      <div><div class="brandname">AJK <span>STORE</span></div><div class="tagline">SHOP SMART, LIVE BETTER</div></div>
-    </div>
-    <button class="cartbtn" onclick="openCart()">🛒 Cart <span class="cartcount" id="cartCount">0</span></button>
-  </div>
-  <div class="searchrow"><input id="search" placeholder="Search products..." oninput="renderProducts()"><button onclick="renderProducts()">Search</button></div>
-  <nav class="nav"><a href="#home">Home</a><a href="#categories">Categories</a><a href="#offers">Offers</a><a href="#products">Products</a><a href="#contact">Contact</a></nav>
-</header>
-<main id="home">
-  <section class="hero">
-    <div class="flag-wrap"><div class="flag"></div><div class="flagpole"></div></div>
-    <div class="hero-copy">
-      <div class="eyebrow">Proud to be Kashmiri</div>
-      <h1>AJK <span>STORE</span></h1>
-      <p>Discover great products, enjoy special prices and shop with confidence.</p>
-      <button class="primary" onclick="document.getElementById('products').scrollIntoView()">Shop Now →</button>
-    </div>
-    <div class="hero-stamp">KASHMIR · OUR PRIDE</div>
-  </section>
-
-  <section class="section" id="categories">
-    <div class="sectionhead"><h2>Shop by Category</h2><a href="#products">View products →</a></div>
-    <div class="category-list" id="categoryList">
-      <button class="category-row" onclick="chooseCategory('Mobiles')"><span class="cat-icon">📱</span><span class="cat-copy"><strong>Mobiles</strong><small>Latest smartphones</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('AirPods')"><span class="cat-icon">🎧</span><span class="cat-copy"><strong>AirPods</strong><small>Wireless earbuds & audio</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Fashion')"><span class="cat-icon">👕</span><span class="cat-copy"><strong>Fashion</strong><small>Men’s and women’s clothing</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Home Appliances')"><span class="cat-icon">🏠</span><span class="cat-copy"><strong>Home Appliances</strong><small>Useful home essentials</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Gifts')"><span class="cat-icon">🎁</span><span class="cat-copy"><strong>Gifts</strong><small>Special gifts for everyone</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Watches')"><span class="cat-icon">⌚</span><span class="cat-copy"><strong>Watches</strong><small>Smart and classic watches</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Bags')"><span class="cat-icon">👜</span><span class="cat-copy"><strong>Bags</strong><small>Backpacks and handbags</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Shoes')"><span class="cat-icon">👟</span><span class="cat-copy"><strong>Shoes</strong><small>Casual and sports footwear</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Beauty & Health')"><span class="cat-icon">🧴</span><span class="cat-copy"><strong>Beauty & Health</strong><small>Personal care products</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Sports')"><span class="cat-icon">⚽</span><span class="cat-copy"><strong>Sports</strong><small>Sports goods and fitness</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Toys')"><span class="cat-icon">🧸</span><span class="cat-copy"><strong>Toys</strong><small>Toys and games for kids</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Accessories')"><span class="cat-icon">🔌</span><span class="cat-copy"><strong>Accessories</strong><small>Mobile and tech accessories</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Computer & IT')"><span class="cat-icon">💻</span><span class="cat-copy"><strong>Computer & IT</strong><small>Laptops and computer accessories</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Kitchen Items')"><span class="cat-icon">🍳</span><span class="cat-copy"><strong>Kitchen Items</strong><small>Kitchen and dining essentials</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Health Care')"><span class="cat-icon">➕</span><span class="cat-copy"><strong>Health Care</strong><small>Everyday health essentials</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Books & Stationery')"><span class="cat-icon">📚</span><span class="cat-copy"><strong>Books & Stationery</strong><small>Books, pens and school supplies</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Baby Products')"><span class="cat-icon">🍼</span><span class="cat-copy"><strong>Baby Products</strong><small>Baby care and daily needs</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Grocery')"><span class="cat-icon">🛒</span><span class="cat-copy"><strong>Grocery</strong><small>Daily household essentials</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Car & Bike')"><span class="cat-icon">🚗</span><span class="cat-copy"><strong>Car & Bike</strong><small>Vehicle accessories</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('Outdoor & Travel')"><span class="cat-icon">🏕️</span><span class="cat-copy"><strong>Outdoor & Travel</strong><small>Travel and outdoor gear</small></span><span class="cat-arrow">›</span></button>
-      <button class="category-row" onclick="chooseCategory('More')"><span class="cat-icon">•••</span><span class="cat-copy"><strong>More Categories</strong><small>New categories can be added anytime</small></span><span class="cat-arrow">›</span></button>
-    </div>
-  </section>
-
-  <section class="section offer" id="offers">
-    <div><small>✦ Special offer ✦</small><h2>1 Ka Sath<br><span>1 FREE!</span></h2><p>Check the latest deals at AJK STORE.</p><button onclick="document.getElementById('products').scrollIntoView()">Shop Offers →</button></div>
-    <div class="gift">🎁</div>
-  </section>
-
-  <section class="section" id="products">
-    <div class="sectionhead"><h2>🔥 Featured Products</h2><a href="#products" onclick="clearCategory()">View all →</a></div>
-    <div class="products" id="productGrid"></div>
-  </section>
-
-  <section class="section benefits">
-    <div class="benefit"><b>🛡️</b>Secure Orders</div>
-    <div class="benefit"><b>🚚</b>Delivery</div>
-    <div class="benefit"><b>🎧</b>Customer Support</div>
-    <div class="benefit"><b>↩️</b>Easy Returns</div>
-  </section>
-
-  <a class="whatsapp" id="waLink" href="#" onclick="return orderWhatsApp()">
-    <div class="waicon">☎</div><div><strong>Order on WhatsApp</strong><span id="waNumber">+92 324 5523205</span></div>
-  </a>
-  <div class="footer">AJK STORE · Shop Smart, Live Better<br>© <span id="year"></span> AJK STORE. All rights reserved.</div>
-</main>
-
-<nav class="bottomnav">
-  <button class="active" onclick="location.href='#home'"><b>⌂</b>Home</button>
-  <button onclick="location.href='#categories'"><b>▦</b>Categories</button>
-  <button onclick="openCart()"><b>🛒</b>Cart</button>
-  <button onclick="openAccount()"><b>♙</b>Account</button>
-  <button onclick="openAdmin()"><b>⚙</b>Admin</button>
-</nav>
-
-<div class="modalback" id="modalBack" onclick="backdropClose(event)">
-  <div class="modal"><div class="modalhead"><h2 id="modalTitle">Your Cart</h2><button class="close" onclick="closeModal()">×</button></div><div id="modalContent"></div></div>
-</div>
-
-<script>
-/* IMPORTANT: replace this with your WhatsApp number in international format,
-   digits only, e.g. 923001234567 (do not include + or spaces). */
-const WHATSAPP_NUMBER = "923245523205";
-
-const starterProducts = [
- {id:1,name:"Wireless Earbuds",category:"Accessories",price:2499,old:3100,emoji:"🎧",discount:"19% OFF"},
- {id:2,name:"Smartphone",category:"Mobiles",price:34999,old:38999,emoji:"📱",discount:"10% OFF"},
- {id:3,name:"Smart Watch",category:"Accessories",price:2499,old:3100,emoji:"⌚",discount:"19% OFF"},
- {id:4,name:"Travel Backpack",category:"Fashion",price:2499,old:2950,emoji:"🎒",discount:"15% OFF"},
- {id:5,name:"Gift Box",category:"Gifts",price:999,old:1299,emoji:"🎁",discount:"23% OFF"},
- {id:6,name:"Home Organizer",category:"Home",price:1499,old:1799,emoji:"🏡",discount:"17% OFF"}
-];
-let products = JSON.parse(localStorage.getItem("ajk_products") || "null") || starterProducts;
-let cart = JSON.parse(localStorage.getItem("ajk_cart") || "[]");
-let activeCategory = "";
-const money = n => "Rs. " + Number(n).toLocaleString("en-PK");
-function save(){localStorage.setItem("ajk_products",JSON.stringify(products));localStorage.setItem("ajk_cart",JSON.stringify(cart));}
-function renderProducts(){
- const q=(document.getElementById("search").value||"").toLowerCase();
- const list=products.filter(p=>(!activeCategory||p.category===activeCategory)&&(`${p.name} ${p.category}`.toLowerCase().includes(q)));
- document.getElementById("productGrid").innerHTML=list.length?list.map(p=>`
- <article class="product"><span class="discount">${esc(p.discount||"DEAL")}</span><div class="product-img">${p.image?`<img src="${p.image}" alt="" style="max-width:90%;max-height:120px;object-fit:contain">`:p.emoji||"🛍️"}</div><div class="product-body"><h3>${esc(p.name)}</h3><div><span class="price">${money(p.price)}</span>${p.old?`<span class="old">${money(p.ol
+const KEY='ajk_store_v3';
+const defaults={categories:['Chargers','Cables','Audio','Power Banks','Smart Gadgets','Accessories'],products:[
+{id:1,name:'Fast USB Wall Charger',category:'Chargers',price:1250,stock:12,emoji:'🔌',desc:'روزمرہ استعمال کے لیے فاسٹ چارجر',tag:'POPULAR'},
+{id:2,name:'Wireless Bluetooth Earbuds',category:'Audio',price:2450,stock:8,emoji:'🎧',desc:'وائرلیس آڈیو اور آسان کنیکٹیویٹی',tag:'TRENDING'},
+{id:3,name:'Braided Fast Charging Cable',category:'Cables',price:450,stock:20,emoji:'🔗',desc:'مضبوط اور کارآمد چارجنگ کیبل',tag:'ESSENTIAL'},
+{id:4,name:'Portable Power Bank',category:'Power Banks',price:3200,stock:6,emoji:'🔋',desc:'سفر اور روزمرہ کے لیے پاور بینک',tag:'POPULAR'},
+{id:5,name:'Smart Watch',category:'Smart Gadgets',price:4500,stock:5,emoji:'⌚',desc:'اسمارٹ فیچرز کے ساتھ واچ',tag:'NEW'},
+{id:6,name:'Mobile Phone Stand',category:'Accessories',price:850,stock:15,emoji:'📱',desc:'موبائل رکھنے کے لیے اسٹینڈ',tag:'USEFUL'}],orders:[],reviews:[],settings:{whatsapp:'',adminPin:'2468',delivery:250,storeName:'AJK STORE',video:''}};
+let db=load(),cart=JSON.parse(localStorage.getItem('ajk_cart')||'[]'),chosenRating=5,activeTab='products';
+function load(){try{return {...defaults,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){return structuredClone(defaults)}}
+function save(){localStorage.setItem(KEY,JSON.stringify(db));renderAll()}
+function money(n){return 'Rs. '+Number(n||0).toLocaleString('en-PK')}
+function toast(t){let x=document.getElementById('toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2300)}
+function modal(title,content){document.getElementById('modalTitle').textContent=title;document.getElementById('modalContent').innerHTML=content;document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function renderAll(){renderCategories();renderProducts();renderCartCount();renderReviews();renderVideo();document.getElementById('year').textContent=new Date().getFullYear()}
+function renderCategories(){let g=document.getElementById('categoryGrid');g.innerHTML=db.categories.map((c,i)=>`<button class="cat" onclick="setCategory('${esc(c)}')"><span>${['🔌','🔗','🎧','🔋','⌚','📱','✨','🛍️'][i%8]}</span><b>${esc(c)}</b></button>`).join('');let f=document.getElementById('filter');let old=f.value;f.innerHTML='<option value="All">All Categories</option>'+db.categories.map(c=>`<option>${esc(c)}</option>`).join('');f.value=db.categories.includes(old)?old:'All'}
+function setCategory(c){document.getElementById('filter').value=c;renderProducts();location.hash='shop'}
+function renderProducts(){let q=(document.getElementById('search')?.value||'').toLowerCase(),cat=document.getElementById('filter')?.value||'All';let list=db.products.filter(p=>(cat==='All'||p.category===cat)&&(p.name.toLowerCase().includes(q)||p.category.toLowerCase().includes(q)));document.getElementById('products').innerHTML=list.length?list.map(p=>`<article class="product"><div class="pimg">${p.image?`<img src="${p.image}" alt="">`:`<div class="pemoji">${p.emoji||'🛍️'}</div>`}</div><div class="pbody"><span class="pill">${esc(p.tag||p.category)}</span><h3>${esc(p.name)}</h3><div class="muted" style="font-size:12px">${esc(p.desc||'AJK STORE collection')}</div><div class="pfoot"><div><div class="price">${money(p.price)}</div><small class="muted">${p.stock>0?'In stock: '+p.stock:'Out of stock'}</small></div><button class="btn small" ${p.stock<=0?'disabled':''} onclick="addCart(${p.id})">+ Add to Cart</button></div></div></article>`).join(''):'<div class="empty">اس تلاش میں کوئی پروڈکٹ نہیں ملی۔</div>'}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function addCart(id){let p=db.products.find(x=>x.id===id);if(!p||p.stock<=0)return;let row=cart.find(x=>x.id===id);if(row)row.qty++;else cart.push({id,qty:1});localStorage.setItem('ajk_cart',JSON.stringify(cart));renderCartCount();toast('پروڈکٹ کارٹ میں شامل ہوگئی')}
+function renderCartCount(){document.getElementById('cartCount').textContent=cart.reduce((a,x)=>a+x.qty,0)}
+function cartTotal(){return cart.reduce((s,x)=>s+(db.products.find(p=>p.id===x.id)?.price||0)*x.qty,0)}
+function openCart(){let rows=cart.map(x=>{let p=db.products.find(y=>y.id===x.id);return p?`<div class="cartrow"><div><b>${esc(p.name)}</b><br><small>${money(p.price)} × ${x.qty}</small></div><div><b>${money(p.price*x.qty)}</b><br><button class="btn ghost small" onclick="changeQty(${p.id},-1)">−</button> <button class="btn ghost small" onclick="changeQty(${p.id},1)">+</button></div></div>`:''}).join('');modal('Your Shopping Cart',rows||'<div class="empty">آپ کا کارٹ خالی ہے۔</div>'+`<div style="display:flex;justify-content:space-between;margin
