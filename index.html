@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ur">
 <head>
@@ -6,55 +5,99 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AJK STORE</title>
 <style>
+:root{--green:#075b43;--green2:#087b55;--bg:#f4f6f8}
 *{box-sizing:border-box}
-body{margin:0;background:#f4f6f8;font-family:Arial,sans-serif;color:#222}
-header{background:#075b43;color:white;padding:22px 16px;text-align:center}
-header h1{margin:0;font-size:27px}
-header p{margin:7px 0 0}
-nav{display:flex;justify-content:center;gap:12px;padding:12px;background:white;position:sticky;top:0}
-button{border:0;border-radius:9px;padding:11px 15px;background:#087b55;color:white;font-size:15px;cursor:pointer}
-.container{padding:15px;max-width:800px;margin:auto}
+body{margin:0;background:var(--bg);font-family:Arial,sans-serif;color:#222}
+header{background:var(--green);color:#fff;padding:20px 14px;text-align:center}
+header h1{margin:0;font-size:27px} header p{margin:7px 0 0}
+nav{display:flex;gap:8px;padding:10px;background:#fff;position:sticky;top:0;z-index:5;overflow-x:auto}
+button,.btn{border:0;border-radius:9px;padding:11px 13px;background:var(--green2);color:#fff;font-size:14px;cursor:pointer;white-space:nowrap}
+button.secondary{background:#52616b}button.danger{background:#c0392b}
+.container{padding:14px;max-width:950px;margin:auto}
 h2{font-size:21px}
+.panel,.card{background:#fff;border-radius:12px;padding:14px;margin:12px 0;box-shadow:0 2px 8px #0001}
+input,textarea,select{width:100%;padding:12px;margin:7px 0;border:1px solid #ccc;border-radius:8px;font-size:15px;background:white}
+textarea{min-height:75px}
 .products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.card{background:white;border-radius:12px;padding:10px;box-shadow:0 2px 8px #0001}
-.card img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+.card{margin:0;padding:10px;min-width:0}
+.card img{width:100%;height:145px;object-fit:contain;background:#f7f7f7;border-radius:8px}
 .card h3{font-size:16px;margin:9px 0}
-.price{color:#087b55;font-weight:bold;margin:8px 0}
-input,textarea{width:100%;padding:12px;margin:7px 0;border:1px solid #ccc;border-radius:8px;font-size:15px}
-.panel{background:white;padding:15px;border-radius:12px;margin:15px 0}
-.hidden{display:none}
-.remove{background:#c0392b}
-footer{text-align:center;padding:20px;color:#666}
+.price{color:var(--green2);font-weight:bold;margin:8px 0}
+.small{font-size:13px;color:#666}
+.hidden{display:none!important}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>*{flex:1}
+.categorybar{display:flex;gap:7px;overflow-x:auto;padding:5px 0 12px}
+.categorybar button{background:#e4ece8;color:#174b3b}
+.categorybar button.active{background:var(--green2);color:#fff}
+.card-actions{display:flex;gap:6px;flex-wrap:wrap}
+.card-actions button{flex:1;padding:9px 7px;font-size:13px}
+footer{text-align:center;padding:22px;color:#666}
+.whatsapp-float{position:fixed;right:16px;bottom:18px;border-radius:30px;background:#19a85b;color:#fff;padding:14px 17px;text-decoration:none;font-weight:bold;box-shadow:0 3px 12px #0003;z-index:10}
+label{font-size:14px;font-weight:bold}
+@media(max-width:380px){.products{grid-template-columns:1fr}.card img{height:190px}}
 </style>
 </head>
 <body>
-
 <header>
-<h1>🛍️ AJK STORE</h1>
-<p>Welcome to our online shopping store</p>
+<h1 id="storeTitle">🛍️ AJK STORE</h1>
+<p id="storeSubtitle">Welcome to our online shopping store</p>
 </header>
-
 <nav>
-<button onclick="showStore()">Home</button>
-<button onclick="showCart()">🛒 Cart (<span id="count">0</span>)</button>
-<button onclick="showAdmin()">Add Product</button>
+<button onclick="showSection('store')">🏠 Home</button>
+<button onclick="showSection('categories')">📂 Categories</button>
+<button onclick="showSection('cart')">🛒 Cart (<span id="count">0</span>)</button>
+<button onclick="showSection('admin')">⚙️ Admin</button>
+<button onclick="showSection('contact')">☎️ Contact</button>
 </nav>
 
-<div class="container">
-
+<main class="container">
 <section id="store">
 <h2>✨ Our Products</h2>
+<input id="search" placeholder="🔎 Search products..." oninput="renderProducts()">
+<div id="categoryFilters" class="categorybar"></div>
 <div class="products" id="products"></div>
+</section>
+
+<section id="categories" class="hidden">
+<div class="panel">
+<h2>📂 Shop by Category</h2>
+<div id="categoryList"></div>
+</div>
 </section>
 
 <section id="admin" class="hidden">
 <div class="panel">
-<h2>➕ Add New Product</h2>
+<h2>➕ Add / Edit Product</h2>
 <input id="pname" placeholder="Product Name">
-<input id="pprice" type="number" placeholder="Price in PKR">
+<input id="pprice" type="number" min="1" placeholder="Price in PKR">
+<select id="pcategory">
+<option value="General">General</option><option>Mobile & Accessories</option><option>AirPods & Earbuds</option><option>Clothing</option><option>Watches</option><option>Home Items</option><option>Other</option>
+</select>
+<label>Product Photo</label>
 <input id="pimage" type="file" accept="image/*">
 <textarea id="pdesc" placeholder="Product Description"></textarea>
-<button onclick="addProduct()">Save Product</button>
+<div class="row">
+<button id="saveProductBtn" onclick="addOrUpdateProduct()">Save Product</button>
+<button class="secondary" onclick="clearProductForm()">Clear</button>
+</div>
+<p class="small">تصویر منتخب کرنے کے بعد Save Product دبائیں۔</p>
+</div>
+
+<div class="panel">
+<h2>⚙️ Store Settings</h2>
+<label>Store Name</label><input id="settingName" placeholder="AJK STORE">
+<label>Store Tagline</label><input id="settingTagline" placeholder="Welcome to our online shopping store">
+<label>WhatsApp Number (country code کے ساتھ، + کے بغیر)</label><input id="settingWhatsapp" placeholder="923001234567" inputmode="numeric">
+<label>Contact Phone</label><input id="settingPhone" placeholder="03XXXXXXXXX">
+<label>Contact Address</label><textarea id="settingAddress" placeholder="Your shop / delivery address"></textarea>
+<button onclick="saveSettings()">Save Settings</button>
+<p class="small">WhatsApp نمبر مثال: 923001234567 (اپنا اصل نمبر درج کریں)۔</p>
+</div>
+
+<div class="panel">
+<h2>📦 Manage Products</h2>
+<div id="manageProducts"></div>
 </div>
 </section>
 
@@ -70,150 +113,127 @@ footer{text-align:center;padding:20px;color:#666}
 </div>
 </section>
 
+<section id="contact" class="hidden">
+<div class="panel">
+<h2>☎️ Contact AJK STORE</h2>
+<p id="contactPhone">Phone: Add your number in Admin Settings.</p>
+<p id="contactAddress">Address: Add your address in Admin Settings.</p>
+<button onclick="contactWhatsApp()">💬 Chat on WhatsApp</button>
 </div>
-
+</section>
+</main>
+<a class="whatsapp-float" href="#" onclick="contactWhatsApp();return false;">WhatsApp</a>
 <footer>© 2027 AJK STORE | Thank you for shopping ❤️</footer>
 
 <script>
-let products=JSON.parse(localStorage.getItem("ajkproducts")||"[]");
-let cart=[];
+const PRODUCT_KEY="ajkproducts", SETTINGS_KEY="ajksettings";
+let products=JSON.parse(localStorage.getItem(PRODUCT_KEY)||"[]");
+let cart=[], selectedCategory="All", editingIndex=-1;
+let settings=JSON.parse(localStorage.getItem(SETTINGS_KEY)||"{}");
 
-function save(){
-localStorage.setItem("ajkproducts",JSON.stringify(products));
+function save(){localStorage.setItem(PRODUCT_KEY,JSON.stringify(products));}
+function showSection(id){
+ ["store","categories","admin","cart","contact"].forEach(x=>document.getElementById(x).classList.add("hidden"));
+ document.getElementById(id).classList.remove("hidden");
+ if(id==="store")renderProducts();
+ if(id==="categories")renderCategories();
+ if(id==="cart")renderCart();
+ if(id==="admin"){renderManageProducts();loadSettings();}
+ if(id==="contact")renderContact();
 }
+function showStore(){showSection("store")}
+function showCart(){showSection("cart")}
+function showAdmin(){showSection("admin")}
+function escapeHTML(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 
-function show(section){
-["store","admin","cart"].forEach(id=>{
-document.getElementById(id).classList.add("hidden");
-});
-document.getElementById(section).classList.remove("hidden");
+function addOrUpdateProduct(){
+ const name=document.getElementById("pname").value.trim();
+ const price=Number(document.getElementById("pprice").value);
+ const file=document.getElementById("pimage").files[0];
+ const desc=document.getElementById("pdesc").value.trim();
+ const category=document.getElementById("pcategory").value;
+ if(!name||price<=0){alert("Product name and valid price enter karein.");return;}
+ const finish=(image)=>{
+   const item={name,price,image:image||(editingIndex>=0?products[editingIndex].image:""),desc,category};
+   if(!item.image){alert("Product ki photo select karein.");return;}
+   if(editingIndex>=0)products[editingIndex]=item;else products.push(item);
+   try{save();clearProductForm();alert("Product saved!");renderProducts();renderManageProducts();}
+   catch(e){alert("Storage full. Chhoti photo select karein.");}
+ };
+ if(file){const reader=new FileReader();reader.onload=()=>finish(reader.result);reader.readAsDataURL(file);}
+ else finish("");
 }
-
-function showStore(){show("store");renderProducts();}
-function showAdmin(){show("admin");}
-function showCart(){show("cart");renderCart();}
-
-function addProduct(){
-let name=document.getElementById("pname").value.trim();
-let price=Number(document.getElementById("pprice").value);
-let file=document.getElementById("pimage").files[0];
-let desc=document.getElementById("pdesc").value.trim();
-
-if(!name || price<=0 || !file){
-alert("Name, price and image required");
-return;
+function clearProductForm(){
+ ["pname","pprice","pimage","pdesc"].forEach(id=>document.getElementById(id).value="");
+ document.getElementById("pcategory").value="General";editingIndex=-1;
+ document.getElementById("saveProductBtn").textContent="Save Product";
 }
-
-let reader=new FileReader();
-
-reader.onload=function(){
-products.push({
-name:name,
-price:price,
-image:reader.result,
-desc:desc
-});
-
-try{
-save();
-alert("Product added!");
-showStore();
-}catch(e){
-products.pop();
-alert("Image too large");
-}
-};
-
-reader.readAsDataURL(file);
-}
-
-if(!name||price<=0||!image){
-alert("Please enter product name, price and image URL");
-return;
-}
-
-products.push({name,price,image,desc});
-save();
-document.getElementById("pname").value="";
-document.getElementById("pprice").value="";
-document.getElementById("pimage").value="";
-document.getElementById("pdesc").value="";
-alert("Product added successfully!");
-showStore();
-}
-
 function renderProducts(){
-let html="";
-products.forEach((p,i)=>{
-html+=`<div class="card">
-<img src="${p.image}" alt="Product" onerror="this.src='https://placehold.co/300x200?text=Product'">
-<h3>${escapeHTML(p.name)}</h3>
-<p>${escapeHTML(p.desc||"")}</p>
-<div class="price">Rs ${p.price}</div>
-<button onclick="addCart(${i})">Add to Cart</button>
-<button class="remove" onclick="deleteProduct(${i})">Delete</button>
-</div>`;
-});
-document.getElementById("products").innerHTML=html||"<p>No products yet. Add your first product!</p>";
+ const term=(document.getElementById("search")?.value||"").toLowerCase();
+ const cats=["All",...new Set(products.map(p=>p.category||"General"))];
+ document.getElementById("categoryFilters").innerHTML=cats.map(c=>`<button class="${selectedCategory===c?'active':''}" onclick="filterCategory('${escapeHTML(c).replace(/'/g,"\\'")}')">${escapeHTML(c)}</button>`).join("");
+ const filtered=products.map((p,i)=>({...p,index:i})).filter(p=>(selectedCategory==="All"||(p.category||"General")===selectedCategory)&&(`${p.name} ${p.desc||""} ${p.category||""}`).toLowerCase().includes(term));
+ document.getElementById("products").innerHTML=filtered.map(p=>`<div class="card">
+ <img src="${p.image||'https://placehold.co/300x200?text=Product'}" alt="${escapeHTML(p.name)}">
+ <h3>${escapeHTML(p.name)}</h3><p class="small">${escapeHTML(p.category||"General")}</p>
+ <p>${escapeHTML(p.desc||"")}</p><div class="price">Rs ${Number(p.price).toLocaleString("en-PK")}</div>
+ <div class="card-actions"><button onclick="addCart(${p.index})">Add to Cart</button><button onclick="buyNow(${p.index})">Order Now</button></div></div>`).join("")||"<p>No products found. Admin se product add karein.</p>";
 }
-
-function escapeHTML(s){
-return String(s).replace(/[&<>"']/g,c=>({
-"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-}[c]));
+function filterCategory(c){selectedCategory=c;renderProducts();}
+function renderCategories(){
+ const cats=[...new Set(products.map(p=>p.category||"General"))];
+ document.getElementById("categoryList").innerHTML=cats.map(c=>`<p><button onclick="selectedCategory='${escapeHTML(c).replace(/'/g,"\\'")}';showSection('store')">${escapeHTML(c)} (${products.filter(p=>(p.category||"General")===c).length})</button></p>`).join("")||"Abhi categories mein products nahi hain.";
 }
-
-function deleteProduct(i){
-if(confirm("Delete this product?")){
-products.splice(i,1);
-save();
-renderProducts();
+function renderManageProducts(){
+ document.getElementById("manageProducts").innerHTML=products.map((p,i)=>`<p>${escapeHTML(p.name)} — Rs ${p.price} <button onclick="editProduct(${i})">Edit</button> <button class="danger" onclick="deleteProduct(${i})">Delete</button></p>`).join("")||"No products added.";
 }
+function editProduct(i){
+ const p=products[i];editingIndex=i;
+ document.getElementById("pname").value=p.name;document.getElementById("pprice").value=p.price;
+ document.getElementById("pdesc").value=p.desc||"";document.getElementById("pcategory").value=p.category||"General";
+ document.getElementById("saveProductBtn").textContent="Update Product";
+ window.scrollTo({top:0,behavior:"smooth"});
 }
-
-function addCart(i){
-cart.push(products[i]);
-document.getElementById("count").textContent=cart.length;
-alert("Added to cart!");
-}
-
+function deleteProduct(i){if(confirm("Delete this product?")){products.splice(i,1);save();renderProducts();renderManageProducts();}}
+function addCart(i){cart.push(products[i]);document.getElementById("count").textContent=cart.length;alert("Added to cart!");}
+function buyNow(i){cart=[products[i]];document.getElementById("count").textContent=cart.length;showSection("cart");}
 function renderCart(){
-let html="",total=0;
-cart.forEach((p,i)=>{
-total+=p.price;
-html+=`<p>${escapeHTML(p.name)} - Rs ${p.price}
-<button class="remove" onclick="removeCart(${i})">Remove</button></p>`;
-});
-document.getElementById("cartitems").innerHTML=html||"Your cart is empty.";
-document.getElementById("total").textContent="Total: Rs "+total;
+ let total=0;
+ document.getElementById("cartitems").innerHTML=cart.map((p,i)=>{total+=Number(p.price);return `<p>${escapeHTML(p.name)} — Rs ${p.price} <button class="danger" onclick="removeCart(${i})">Remove</button></p>`;}).join("")||"Your cart is empty.";
+ document.getElementById("total").textContent="Total: Rs "+total.toLocaleString("en-PK");
 }
-
-function removeCart(i){
-cart.splice(i,1);
-document.getElementById("count").textContent=cart.length;
-renderCart();
-}
-
+function removeCart(i){cart.splice(i,1);document.getElementById("count").textContent=cart.length;renderCart();}
+function whatsappNumber(){return String(settings.whatsapp||"").replace(/\D/g,"");}
 function orderNow(){
-if(!cart.length){alert("Your cart is empty");return;}
-let name=document.getElementById("customer").value.trim();
-let phone=document.getElementById("phone").value.trim();
-let address=document.getElementById("address").value.trim();
-if(!name||!phone||!address){
-alert("Please fill in your name, phone and address");
-return;
+ if(!cart.length){alert("Your cart is empty");return;}
+ const name=document.getElementById("customer").value.trim(),phone=document.getElementById("phone").value.trim(),address=document.getElementById("address").value.trim();
+ if(!name||!phone||!address){alert("Name, phone and delivery address fill karein.");return;}
+ const number=whatsappNumber();if(!number){alert("Pehle Admin Settings mein apna WhatsApp number save karein.");return;}
+ const total=cart.reduce((s,p)=>s+Number(p.price),0);
+ const message=`AJK STORE ORDER\nName: ${name}\nPhone: ${phone}\nAddress: ${address}\nProducts: ${cart.map(p=>p.name+" Rs "+p.price).join(", ")}\nTotal: Rs ${total}`;
+ window.open("https://wa.me/"+number+"?text="+encodeURIComponent(message),"_blank");
 }
-let total=cart.reduce((s,p)=>s+p.price,0);
-let message="AJK STORE ORDER%0AName: "+encodeURIComponent(name)+
-"%0APhone: "+encodeURIComponent(phone)+
-"%0AAddress: "+encodeURIComponent(address)+
-"%0AProducts: "+encodeURIComponent(cart.map(p=>p.name+" Rs "+p.price).join(", "))+
-"%0ATotal: Rs "+total;
-let whatsappNumber="923XXXXXXXXX";
-window.open("https://wa.me/"+whatsappNumber+"?text="+message,"_blank");
+function contactWhatsApp(){const n=whatsappNumber();if(!n){alert("Admin Settings mein WhatsApp number save karein.");return;}window.open("https://wa.me/"+n,"_blank");}
+function loadSettings(){
+ document.getElementById("settingName").value=settings.name||"AJK STORE";
+ document.getElementById("settingTagline").value=settings.tagline||"Welcome to our online shopping store";
+ document.getElementById("settingWhatsapp").value=settings.whatsapp||"";
+ document.getElementById("settingPhone").value=settings.phone||"";
+ document.getElementById("settingAddress").value=settings.address||"";
 }
-
-renderProducts();
+function saveSettings(){
+ settings={name:document.getElementById("settingName").value.trim()||"AJK STORE",tagline:document.getElementById("settingTagline").value.trim(),whatsapp:document.getElementById("settingWhatsapp").value.trim(),phone:document.getElementById("settingPhone").value.trim(),address:document.getElementById("settingAddress").value.trim()};
+ localStorage.setItem(SETTINGS_KEY,JSON.stringify(settings));applySettings();alert("Settings saved!");
+}
+function applySettings(){
+ document.getElementById("storeTitle").textContent="🛍️ "+(settings.name||"AJK STORE");
+ document.getElementById("storeSubtitle").textContent=settings.tagline||"Welcome to our online shopping store";
+}
+function renderContact(){
+ document.getElementById("contactPhone").textContent="Phone: "+(settings.phone||"Add your number in Admin Settings.");
+ document.getElementById("contactAddress").textContent="Address: "+(settings.address||"Add your address in Admin Settings.");
+}
+applySettings();renderProducts();document.getElementById("count").textContent=cart.length;
 </script>
 </body>
 </html>
