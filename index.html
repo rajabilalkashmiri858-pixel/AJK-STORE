@@ -1,140 +1,78 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta property="og:title" content="TOP AJK STORE">
-    <meta property="og:description" content="Online shopping store - TOP AJK STORE">
-    <meta property="og:type" content="website">
-    <meta name="theme-color" content="#2563eb">
-    <link rel="manifest" href="manifest.json">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="apple-mobile-web-app-title" content="TOP AJK STORE">
-    <title>TOP AJK STORE</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap">
-    <style>
-        html { scroll-behavior: smooth; }
-        body { font-family: 'Open Sans', sans-serif; }
-        h1, h2, h3, .brand { font-family: 'Montserrat', sans-serif; }
-        body.no-scroll { overflow: hidden; }
-    </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kashmir Mart – Kashmir ki apni online shop</title>
+<meta name="description" content="Kashmir ki apni online shop. Kapray, jootay, gadgets aur ghar ka saman. Poore Azad Kashmir mein delivery.">
+<style>
+:root{--green:#176b45;--deep:#103c2b;--gold:#e6ad42;--cream:#fbf8f1;--ink:#202820;--muted:#748078;--line:#e8ece8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1200px,94%);margin:auto}
+.announcement{background:var(--deep);color:#fff;padding:8px 0;text-align:center;font-size:13px}.ticker{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}.ticker b{color:#ffd98c}
+.contactline{background:#f4f7f4;border-bottom:1px solid var(--line);font-size:13px;color:#47564d}.contactline .wrap{display:flex;justify-content:space-between;padding:8px 0;gap:12px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 12px #163c2910}.head{display:flex;align-items:center;gap:18px;padding:14px 0}.logo{font-size:25px;line-height:1;font-weight:900;color:var(--deep);white-space:nowrap}.logo span{color:var(--gold)}.search{flex:1;display:flex;border:1px solid #dce4dc;border-radius:8px;overflow:hidden}.search input{border:0;outline:0;padding:12px 14px;min-width:0;flex:1}.search button,.primary{background:var(--green);color:#fff;border:0;padding:11px 17px}.headlinks{display:flex;gap:15px;align-items:center;font-size:13px}.headlinks button{background:none;border:0;color:var(--deep);padding:5px}
+nav{border-top:1px solid var(--line);display:flex;gap:22px;overflow:auto;white-space:nowrap;padding:11px 0;font-size:13px}nav a:hover,.textlink{color:var(--green)}
+.hero{margin:20px auto;border-radius:14px;overflow:hidden;min-height:340px;display:flex;align-items:center;color:#fff;padding:36px;background:linear-gradient(90deg,#0a2e21ed 0%,#0a2e2199 55%,#0a2e2122 100%),url('https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1600&q=85') center/cover}.hero div{max-width:580px}.hero small{color:#ffd98c;font-weight:bold;letter-spacing:1.5px}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.08;margin:12px 0}.hero p{font-size:17px;color:#edf4ee}.btn{display:inline-block;border:0;border-radius:6px;padding:11px 17px;background:var(--gold);color:#202820;font-weight:bold;margin:7px 7px 0 0}.btn.light{background:#fff;color:var(--deep)}
+.grid{display:grid;gap:14px}.features{grid-template-columns:repeat(4,1fr);margin:18px 0}.feature{border:1px solid var(--line);border-radius:9px;padding:13px;display:flex;gap:10px;align-items:center;background:#fff}.feature i{font-style:normal;font-size:23px}.feature b{display:block;color:var(--deep)}
+.heading{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:31px 0 14px}.heading h2{font-size:24px;margin:0;color:#1d3025}.heading p{margin:0;color:var(--muted);font-size:13px}
+.categories{grid-template-columns:repeat(6,1fr)}.cat{border:1px solid var(--line);border-radius:9px;text-align:center;padding:16px 7px;background:#fff;font-weight:bold;font-size:13px;transition:.2s}.cat:hover{border-color:var(--green);transform:translateY(-2px)}.cat span{display:block;font-size:28px;margin-bottom:7px}
+.deals{grid-template-columns:repeat(3,1fr)}.deal{padding:20px;border-radius:11px;color:white;background:linear-gradient(120deg,#164c35,#4b9068);min-height:155px}.deal:nth-child(2){background:linear-gradient(120deg,#79491e,#ce913d)}.deal:nth-child(3){background:linear-gradient(120deg,#283d63,#6281ac)}.deal h3{font-size:21px;margin:7px 0}.deal p{margin:0;color:#f4f4f4}.deal .btn{font-size:13px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{border:1px solid var(--line);border-radius:30px;background:white;padding:8px 15px;font-size:13px}.tabs button.active{background:var(--green);color:white;border-color:var(--green)}
+.products{grid-template-columns:repeat(4,1fr)}.product{border:1px solid var(--line);border-radius:10px;overflow:hidden;position:relative;background:#fff}.product img{width:100%;height:190px;object-fit:cover;background:#f1f3f1}.pinfo{padding:12px}.pinfo h3{font-size:14px;margin:0 0 6px;min-height:38px}.price{font-weight:bold;color:var(--green);font-size:17px}.old{font-size:12px;color:#89928d;text-decoration:line-through;margin-left:5px}.save{font-size:12px;color:#6c786f;margin-top:3px}.tag{position:absolute;top:9px;left:9px;background:#c84d3f;color:white;padding:4px 7px;border-radius:4px;font-size:11px}.add{width:100%;border:0;border-radius:5px;background:var(--green);color:white;padding:9px;margin-top:10px}.add:hover,.primary:hover{background:var(--deep)}
+.promo{margin:28px 0;background:var(--cream);border-radius:12px;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:15px}.promo h2{margin:0;color:var(--deep)}
+.two{grid-template-columns:repeat(2,1fr)}.three{grid-template-columns:repeat(3,1fr)}.tile{background:#f6f8f5;border-radius:10px;padding:18px}.tile h3{margin:5px 0;color:var(--deep)}.tile p{margin:0;color:#68756d;font-size:14px}
+.stats{background:var(--deep);color:white;border-radius:12px;padding:22px;grid-template-columns:repeat(4,1fr);text-align:center}.stats strong{font-size:27px;color:#ffd98c;display:block}.stats span{font-size:13px}
+.review{border:1px solid var(--line);border-radius:10px;padding:16px}.review .stars{color:#d99b27}.review p{font-style:italic}.review small{color:var(--muted)}
+footer{background:#103326;color:#e7f0e9;margin-top:40px;padding:34px 0}.foot{grid-template-columns:2fr 1fr 1fr 1.2fr}.foot h3{color:#fff;margin-top:0}.foot a{display:block;color:#d0ded4;font-size:13px;margin:8px 0}.foot p{font-size:14px;color:#d0ded4}.copyright{text-align:center;border-top:1px solid #ffffff22;margin-top:25px;padding-top:18px;font-size:12px;color:#c4d2c8}
+.float{position:fixed;z-index:30;bottom:16px;border:0;border-radius:30px;padding:12px 17px;color:white;box-shadow:0 4px 16px #0003}.wa{left:15px;background:#1eaf59}.cartfloat{right:15px;background:var(--green)}
+.modal{display:none;position:fixed;inset:0;background:#0008;z-index:50;align-items:center;justify-content:center;padding:15px}.modal.show{display:flex}.dialog{background:#fff;border-radius:12px;padding:22px;width:min(500px,100%);max-height:85vh;overflow:auto}.dialog h2{margin-top:0}.close{float:right;border:0;background:#edf2ed;border-radius:50%;width:30px;height:30px}.field{width:100%;padding:11px;border:1px solid #dce4dc;border-radius:6px;margin:6px 0 12px}.cartrow{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0}
+.mobilebottom{display:none}
+@media(max-width:850px){.head{flex-wrap:wrap}.search{order:3;flex-basis:100%}.headlinks{margin-left:auto}.categories{grid-template-columns:repeat(4,1fr)}.products{grid-template-columns:repeat(3,1fr)}.features{grid-template-columns:repeat(2,1fr)}.foot{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{width:93%}.logo{font-size:21px}.hero{min-height:300px;padding:24px}.hero p{font-size:15px}.categories{grid-template-columns:repeat(3,1fr);gap:8px}.cat{padding:12px 4px;font-size:11px}.cat span{font-size:24px}.products{grid-template-columns:repeat(2,1fr);gap:9px}.product img{height:145px}.pinfo{padding:9px}.deals{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr);gap:18px}.three,.two{grid-template-columns:1fr}.promo{display:block}.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}.headlinks{gap:7px}.headlinks button{font-size:12px}.contactline .wrap{justify-content:center}.mobilebottom{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:25;background:white;border-top:1px solid var(--line);justify-content:space-around;padding:8px;font-size:12px}.float{bottom:60px}.cartfloat{right:10px}.wa{left:10px}}
+</style>
 </head>
-<body class="bg-gray-50 text-gray-800">
-
-    <header class="sticky top-0 z-30 bg-white shadow">
-        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center gap-3">
-            <a href="index.html" class="brand text-lg sm:text-xl font-extrabold text-blue-600 shrink-0">TOP AJK STORE</a>
-            <input id="searchInput" type="search" placeholder="Search products..."
-                class="flex-1 min-w-0 px-4 py-2 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
-            <button id="cartBtn" aria-label="Open cart" class="relative p-2 rounded-full hover:bg-gray-100 shrink-0">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.3 2.3c-.6.6-.2 1.7.7 1.7H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
-                </svg>
-                <span id="cartCount" class="absolute -top-1 -right-1 bg-red-500 text-white text-xs font-bold rounded-full min-w-[20px] h-5 px-1 flex items-center justify-center hidden">0</span>
-            </button>
-        </div>
-    </header>
-
-    <section class="bg-gradient-to-r from-blue-600 to-purple-600 text-white">
-        <div class="max-w-6xl mx-auto px-4 py-12 sm:py-16 text-center">
-            <h1 class="text-3xl sm:text-5xl font-extrabold mb-3">Welcome to TOP AJK STORE</h1>
-            <p class="text-blue-100 mb-6">Best quality products at the best prices. Cash on delivery available.</p>
-            <a href="#products" class="inline-block bg-white text-blue-600 font-semibold px-6 py-3 rounded-full shadow hover:bg-blue-50">Shop Now</a>
-        </div>
-    </section>
-
-    <section class="max-w-6xl mx-auto px-4 py-6 grid grid-cols-3 gap-3 text-center text-xs sm:text-sm">
-        <div class="bg-white rounded-xl p-3 shadow-sm">🚚<br><b>Fast Delivery</b></div>
-        <div class="bg-white rounded-xl p-3 shadow-sm">💵<br><b>Cash on Delivery</b></div>
-        <div class="bg-white rounded-xl p-3 shadow-sm">✅<br><b>Quality Products</b></div>
-    </section>
-
-    <main id="products" class="max-w-6xl mx-auto px-4 pb-12">
-        <h2 class="text-2xl font-bold mb-4">Our Products</h2>
-        <div id="categoryBar" class="flex gap-2 overflow-x-auto pb-3 mb-4"></div>
-        <div id="productGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5"></div>
-        <p id="emptyMsg" class="hidden text-center text-gray-500 py-12">No products found.</p>
-    </main>
-
-    <footer class="bg-gray-800 text-gray-300 text-center text-sm py-6">
-        <p class="brand font-bold text-white mb-1">TOP AJK STORE</p>
-        <p>&copy; 2027 TOP AJK STORE. All rights reserved.</p>
-    </footer>
-
-    <div id="overlay" class="fixed inset-0 bg-black/50 z-40 hidden"></div>
-
-    <aside id="cartDrawer" class="fixed top-0 right-0 bottom-0 w-full max-w-sm bg-white z-50 shadow-2xl flex flex-col translate-x-full transition-transform duration-300">
-        <div class="flex items-center justify-between p-4 border-b">
-            <h2 class="text-lg font-bold">Your Cart</h2>
-            <button id="cartClose" aria-label="Close cart" class="p-1 text-2xl leading-none hover:bg-gray-100 rounded">&times;</button>
-        </div>
-        <div id="cartItems" class="flex-1 overflow-y-auto p-4 space-y-3"></div>
-        <div class="p-4 border-t">
-            <div class="flex justify-between font-bold text-lg mb-3">
-                <span>Total</span><span id="cartTotal">Rs 0</span>
-            </div>
-            <button id="checkoutBtn" class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed">Checkout</button>
-        </div>
-    </aside>
-
-    <div id="checkoutModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
-        <div class="absolute inset-0 bg-black/50" data-close-modal></div>
-        <div class="relative bg-white rounded-2xl shadow-2xl w-full max-w-md max-h-[90vh] overflow-y-auto p-6">
-            <form id="checkoutForm" class="space-y-4">
-                <h2 class="text-xl font-bold">Checkout</h2>
-                <div>
-                    <label for="custName" class="block text-sm font-medium mb-1">Full name</label>
-                    <input id="custName" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none">
-                </div>
-                <div>
-                    <label for="custPhone" class="block text-sm font-medium mb-1">Phone number</label>
-      <!DOCTYPE html>
-                    <html lang="en" dir="ltr">
-                    <head>
-                    <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-                    <meta name="theme-color" content="#071b2d"><title>AJK STORE</title>
-                    <style>
-                    :root{--navy:#071b2d;--navy2:#0d2b43;--gold:#e5b84b;--cream:#f5f7fa;--ink:#142536;--muted:#718096;--green:#16865b;--red:#c53b45;--line:#e5eaf0}
-                    *{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Nastaliq Urdu",sans-serif;background:var(--cream);color:var(--ink)}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:11px 15px;background:var(--gold);color:#172638;font-weight:700}button.secondary{background:#e8eef4;color:#183047}button.dark{background:var(--navy);color:#fff}button.danger{background:#fae6e7;color:var(--red)}button.small{padding:7px 10px;font-size:13px}.top{background:linear-gradient(120deg,#061827,#123c59);color:#fff;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:10;box-shadow:0 5px 18px #0015}.brand{display:flex;align-items:center;gap:10px}.flag{font-size:27px}.brand h1{font-size:20px;margin:0;letter-spacing:1px}.brand small{display:block;color:#cbd8e2;font-size:11px;margin-top:3px}.iconbtn{background:#ffffff18;color:white;font-size:20px;padding:8px 12px}.hero{padding:35px 20px;color:white;background:linear-gradient(115deg,#071b2dE8,#0d3858D9),radial-gradient(circle at 20% 10%,#2c6b8d,#071b2d);min-height:205px;display:flex;align-items:center;justify-content:space-between;gap:20px}.hero h2{font-size:clamp(25px,5vw,42px);margin:0 0 10px}.hero p{color:#d7e4ed;margin:0 0 17px;line-height:1.7}.heroBadge{font-size:65px;filter:drop-shadow(0 8px 12px #0005)}.wrap{max-width:1150px;margin:auto;padding:18px}.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}.toolbar input{flex:1;min-width:160px}.field,input,select,textarea{width:100%;padding:11px 12px;border:1px solid #d9e1e9;border-radius:10px;background:#fff;color:var(--ink);outline:none}.field:focus,input:focus,select:focus,textarea:focus{border-color:#4b91ba;box-shadow:0 0 0 3px #4b91ba20}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:14px}.card{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 5px 17px #122b3b09}.prodimg{height:155px;background:linear-gradient(135deg,#e9f0f5,#d6e1e9);display:flex;align-items:center;justify-content:center;font-size:55px;color:#8095a5}.prodimg img{width:100%;height:100%;object-fit:cover}.cardbody{padding:13px}.card h3{margin:0 0 7px;font-size:17px}.muted{color:var(--muted);font-size:13px}.price{font-weight:800;color:#0b6c4a;font-size:19px;margin:10px 0}.row{display:flex;align-items:center;justify-content:space-between;gap:8px}.actions{display:flex;gap:7px;flex-wrap:wrap}.sectiontitle{font-size:21px;margin:18px 0 12px}.pill{background:#eaf2f7;color:#234b65;padding:5px 9px;border-radius:20px;font-size:12px}.panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px;margin:13px 0}.hidden{display:none!important}.drawerbg{position:fixed;inset:0;background:#0008;z-index:20}.drawer{position:absolute;left:0;top:0;height:100%;width:min(330px,88vw);background:#fff;padding:18px;overflow:auto;box-shadow:-10px 0 30px #0002}.drawerhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.menuitem{width:100%;text-align:left;margin:5px 0;background:#f0f4f7;color:#183047}.menuitem:hover{background:#e1ebf1}.modalbg{position:fixed;inset:0;background:#0009;z-index:30;display:flex;align-items:center;justify-content:center;padding:15px}.modal{background:white;width:min(560px,100%);max-height:90vh;overflow:auto;border-radius:17px;padding:18px}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.full{grid-column:1/-1}.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.stat{background:#f0f5f8;border-radius:12px;padding:14px}.stat b{display:block;font-size:22px;color:#0c6749;margin-top:5px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:480px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);font-size:14px}th{background:#f3f6f8}.stars{color:#e3a51b;letter-spacing:2px}.notice{padding:12px;border-radius:10px;background:#fff6dc;color:#73540d;line-height:1.6}.footer{text-align:center;padding:25px;color:#718096;font-size:13px}.tabs{display:flex;gap:7px;overflow:auto;padding-bottom:5px}.tabs button{white-space:nowrap}.empty{text-align:center;padding:30px;color:#7b8b98}.qty{display:flex;align-items:center;gap:8px}.qty button{padding:5px 10px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#102b3d;color:white;padding:12px 18px;border-radius:12px;z-index:60;box-shadow:0 8px 25px #0003}
-                    @media(max-width:600px){.hero{padding:25px 17px}.heroBadge{font-size:45px}.wrap{padding:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.prodimg{height:115px}.cardbody{padding:10px}.card h3{font-size:15px}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.top .brand h1{font-size:17px}.statgrid{grid-template-columns:1fr 1fr}}
-                    </style></head>
-                    <body>
-                    <header class="top"><button class="iconbtn" onclick="openMenu()" aria-label="Menu">☰</button><div class="brand"><span class="flag">🏴</span><div><h1 id="headName">AJK STORE</h1><small>Azad Jammu & Kashmir • Online Shopping</small></div></div><button class="iconbtn" onclick="showCart()">🛒 <span id="cartCount">0</span></button></header>
-                    <section class="hero"><div><h2 id="heroTitle">Welcome to AJK STORE</h2><p id="heroText">A simple and trusted shopping experience across Kashmir.</p><button onclick="scrollProducts()">Shop Now</button></div><div class="heroBadge">🏔️ 🛍️</div></section>
-                    <main class="wrap"><div class="toolbar"><input id="search" placeholder="Search products..." oninput="renderProducts()"><select id="categoryFilter" onchange="renderProducts()"><option value="">All Categories</option></select></div><div class="row"><h2 class="sectiontitle">Featured Products</h2><span class="pill" id="productCount">0 Products</span></div><div id="products" class="grid"></div>
-                    <section class="panel"><h2 class="sectiontitle">⭐ Rate Our Store</h2><p class="muted">Choose a rating for AJK STORE.</p><div class="stars" id="ratingStars" style="font-size:30px;cursor:pointer">☆ ☆ ☆ ☆ ☆</div><textarea id="reviewText" rows="2" placeholder="Write a review (optional)" style="margin:10px 0"></textarea><button onclick="submitRating()">Submit Rating</button><span id="ratingThanks" class="muted"></span></section>
-                    <section class="panel"><h2 class="sectiontitle">🚚 Delivery</h2>آزاد کشمیر اور پاکستان کے منتخب علاقوں میں Delivery In stock ہے۔ Delivery کی In stockی اور چارجز کی تصدیق آرڈر کے وقت کی جائے گی۔</section></main>
-                    <footer class="footer">© <span id="year"></span> <span id="footName">AJK STORE</span> — Made with love for Kashmir 🏔️</footer>
-                    <div id="drawerBg" class="drawerbg hidden" onclick="if(event.target===this)closeMenu()"><aside class="drawer"><div class="drawerhead"><h2>☰ Menu</h2><button class="secondary" onclick="closeMenu()">✕</button></div><button class="menuitem" onclick="closeMenu();scrollProducts()">🏠 Home / Shop</button><button class="menuitem" onclick="closeMenu();showCart()">🛒 My Cart</button><button class="menuitem" onclick="closeMenu();trackOrder()">📦 Track Order</button><button class="menuitem" onclick="closeMenu();showOrdersLookup()">🧾 Invoice / Order</button><button class="menuitem" onclick="closeMenu();adminLogin()">⚙️ Admin Settings</button><hr><p class="muted">AJK STORE • Store menu</p></aside></div>
-                    <div id="modalBg" class="modalbg hidden" onclick="if(event.target===this)closeModal()"><div class="modal"><div class="modalhead"><h2 id="modalTitle">Details</h2><button class="secondary" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div><div id="toast" class="toast hidden"></div>
-                    <script>
-                    const KEY='ajk_store_v1';
-                    const seed={settings:{name:'AJK STORE',title:'Welcome to AJK STORE',hero:'A simple and trusted shopping experience across Kashmir.',whatsapp:'',delivery:'کشمیر بھر میں Delivery In stock ہے۔',adminPass:'1234',currency:'Rs'},products:[{id:1,name:'اسمارٹ Phone',category:'موبائل',price:25000,stock:5,desc:'Add your product description here',image:'',emoji:'📱'},{id:2,name:'وائرلیس ایئربڈز',category:'ایکسسریز',price:3500,stock:10,desc:'Great sound and comfortable design',image:'',emoji:'🎧'},{id:3,name:'اسمارٹ واچ',category:'ایکسسریز',price:5200,stock:7,desc:'Smart watch for everyday use',image:'',emoji:'⌚'}],orders:[],reviews:[],nextId:4};
-                    let db=load(),cart=JSON.parse(localStorage.getItem('ajk_cart')||'[]'),rating=0,admin=false;
-                    function load(){try{return JSON.parse(localStorage.getItem(KEY))||structuredClone(seed)}catch(e){return JSON.parse(JSON.stringify(seed))}}
-                    function save(){localStorage.setItem(KEY,JSON.stringify(db));syncSettings()}
-                    function syncSettings(){let s=db.settings;document.getElementById('headName').textContent=s.name;document.getElementById('footName').textContent=s.name;document.getElementById('heroTitle').textContent=s.title;document.getElementById('heroText').textContent=s.hero;document.title=s.name;document.getElementById('year').textContent=new Date().getFullYear()}
-                    function money(n){return (db.settings.currency||'Rs')+' '+Number(n||0).toLocaleString('en-PK')}
-                    function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-                    function toast(t){let e=document.getElementById('toast');e.textContent=t;e.classList.remove('hidden');setTimeout(()=>e.classList.add('hidden'),2300)}
-                    function openMenu(){document.getElementById('drawerBg').classList.remove('hidden')}function closeMenu(){document.getElementById('drawerBg').classList.add('hidden')}
-                    function openModal(title,body){document.getElementById('modalTitle').textContent=title;document.getElementById('modalBody').innerHTML=body;document.getElementById('modalBg').classList.remove('hidden')}function closeModal(){document.getElementById('modalBg').classList.add('hidden')}
-                    function scrollProducts(){document.getElementById('products').scrollIntoView({behavior:'smooth'})}
-                    function refreshCats(){let el=document.getElementById('categoryFilter'),v=el.value;let cats=[...new Set(db.products.map(p=>p.category).filter(Boolean))];el.innerHTML='<option value="">All Categories</option>'+cats.map(c=>`<option>${esc(c)}</option>`).join('');el.value=cats.includes(v)?v:''}
-                    function renderProducts(){refreshCats();let q=(document.getElementById('search').value||'').toLowerCase(),cat=document.getElementById('categoryFilter').value;let list=db.products.filter(p=>(!cat||p.category===cat)&&(`${p.name} ${p.category} ${p.desc}`.toLowerCase().includes(q)));document.getElementById('productCount').textContent=list.length+' Products';document.getElementById('products').innerHTML=list.length?list.map(p=>`<article class="card"><div class="prodimg">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}" onerror="this.remove()">`:esc(p.emoji||'🛍️')}</div><div class="cardbody"><h3>${esc(p.name)}</h3><div class="muted">${esc(p.category||'General')} • In stock: ${p.stock}</div><div class="price">${money(p.price)}</div><div class="actions"><button onclick="addCart(${p.id})" ${p.stock<1?'disabled':''}>Add to Cart</button><button class="secondary small" onclick="productDetail(${p.id})">Description</button></div></div></article>`).join(''):'<div class="empty">No products found.</div>'}
-                    function updateCart(){localStorage.setItem('ajk_cart',JSON.stringify(cart));document.getElementById('cartCount').textContent=cart.reduce((a,x)=>a+x.qty,0)}
-                    function addCart(id){let p=db.products.find(x=>x.id===id);if(!p||p.stock<1)return toast('یہ پروڈکٹ In stock نہیں');let c=cart.find(x=>x.id===id);if(c)c.qty++;else cart.push({id,qty:1});updateCart();toast('Product added to cart')}
-                    function productDetail(id){let p=db.products.find(x=>x.id===id);if(!p)return;openModal(p.name,`<p>${esc(p.desc)}</p><p class="price">${money(p.price)}</p><p>Stock: ${p.stock}</p><button onclick="addCart(${p.id});closeModal()">Add to Cart</button>`)}
-                    function showCart(){let rows=cart.map(c=>{let p=db.products.find(x=>x.id===c.id);return p?`<div class="row panel"><div><b>${esc(p.name)}</b><div class="muted">${money(p.price)} × ${c.qty}</div></div><div class="qty"><button class="secondary" onclick="changeQty(${p.id},-1)">−</button>${c.qty}<button class="secondary" onclick="changeQty(${p.id},1)">+</button><button class="danger small" onclick="removeCart(${p.id})">✕</button></div></div>`:''}).join('');let total=cart.reduce((a,c)=>a+(db.products.find(p=>p.id===c.id)?.price||0)*c.qty,0);openModal('🛒 Your Cart',`${rows||'<div class="empty">Your cart is empty.</div>'}<div class="row"><b>Total</b><b class="price">${money(total)}</b></div>${cart.length?'<button class="dark" onclick="checkout()">Checkout / Place Order</button>':''}`)}
-                    function changeQty(id,d){let c=cart.find(x=>x.id===id),p=db.products.find(x=>x.id===id);if(!c)return;c.qty=Math.max(1,Math.min(p.stock,c.qty+d));updateCart();showCart()}function removeCart(id){cart=cart.filter(x=>x.id!==id);updateCart();showCart()}
-                    function checkout(){let total=cart.reduce((a,c)=>a+(db.products.find(p=>p.id===c.id)?.price||0)*c.qty,0);openModal('آرڈر کی Details',`<form id="checkoutForm" onsubmit="placeOrder(event)"><div cla
-
-واٹسپ کا لوگو بھی لگاو 
-
-
-
-
-
-
+<body>
+<div class="announcement"><div class="wrap ticker"><span>Poore Azad Kashmir mein delivery</span><span>Payment saman milne par</span><b>Shadi ki deal, 12% off</b><b>Sardi ki deal, 15% off</b><b>Shoes par bachat, 10% off</b><b>Shehad aur akhrot, 12% off</b></div></div>
+<div class="contactline"><div class="wrap"><span>📦 <a href="#" onclick="openModal('trackModal')">Track order</a>　|　<a href="#" onclick="openModal('partnerModal')">Become a partner</a></span><span>WhatsApp <a href="https://wa.me/923078494720">+92 307 8494720</a></span></div></div>
+<header><div class="wrap">
+ <div class="head"><a class="logo" href="#">KASHMIR <span>MART</span></a>
+  <div class="search"><input id="searchBox" placeholder="Kya dhoond rahe hain?" oninput="renderProducts()"><button onclick="renderProducts()">Search</button></div>
+  <div class="headlinks"><button onclick="openModal('accountModal')">👤 Account</button><button onclick="showSaved()">♡ Saved</button><button onclick="showCart()">🛒 Cart <b id="cartCount">0</b></button></div>
+ </div>
+ <nav><a href="#">All categories</a><a href="#women">Women's Fashion</a><a href="#men">Men's Fashion</a><a href="#shoes">Shoes & Footwear</a><a href="#winter">Winter Collection</a><a href="#beauty">Beauty & Personal Care</a><a href="#jewellery">Jewellery</a><a href="#islamic">Islamic Products</a><a href="#blog">Blog</a><a href="#deals">Deals</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero"><div><small>KASHMIR KI APNI ONLINE SHOP</small><h1>Kashmir ki apni online shop</h1><p>Kapray, jootay, gadgets aur ghar ka saman. Ghar baithe order karein.</p><a class="btn" href="#products">Abhi khareedein</a><a class="btn light" href="#deals">Aaj ki deals</a></div></section>
+<section class="grid features"><div class="feature"><i>🚚</i><div><b>Home delivery</b>Poore Azad Kashmir</div></div><div class="feature"><i>💵</i><div><b>Cash on delivery</b>Saman milne par</div></div><div class="feature"><i>🏬</i><div><b>Hamari shop</b>Kotli, Azad Kashmir</div></div><div class="feature"><i>☎️</i><div><b>Call ya SMS</b>+92 307 8494720</div></div></section>
+<div class="grid deals" id="deals"><article class="deal"><small>12% OFF</small><h3>Shadi ki deal</h3><p>Shadi ke liye kadhai wale suits.</p><a class="btn" href="#women">Deal dekhein</a></article><article class="deal"><small>15% OFF</small><h3>Sardi ki deal</h3><p>Sweaters, jackets aur garam shawls.</p><a class="btn" href="#winter">Deal dekhein</a></article><article class="deal"><small>10% OFF</small><h3>Shoes par bachat</h3><p>Sneakers aur formal, sab par discount.</p><a class="btn" href="#shoes">Deal dekhein</a></article></div>
+<div class="heading" id="categories"><div><h2>Kya khareedna hai?</h2><p>Apni pasand ki category chunein</p></div><a class="textlink" href="#products">Sab categories →</a></div>
+<section class="grid categories">
+<a class="cat" href="#products" onclick="setCategory('Men\\'s Fashion')"><span>👔</span>Men's Fashion</a><a class="cat" href="#products" onclick="setCategory('Women\\'s Fashion')"><span>👗</span>Women's Fashion</a><a class="cat" href="#products" onclick="setCategory('Kids & Baby')"><span>🧸</span>Kids & Baby Products</a><a class="cat" href="#products" onclick="setCategory('Shoes')"><span>👟</span>Shoes & Footwear</a><a class="cat" href="#products" onclick="setCategory('Bags')"><span>👜</span>Bags & Wallets</a><a class="cat" href="#products" onclick="setCategory('Beauty')"><span>🧴</span>Beauty & Personal Care</a><a class="cat" href="#products" onclick="setCategory('Health')"><span>💪</span>Health & Fitness</a><a class="cat" href="#products" onclick="setCategory('Watches')"><span>⌚</span>Watches & Accessories</a><a class="cat" href="#products" onclick="setCategory('Jewellery')"><span>💍</span>Jewellery</a><a class="cat" href="#products" onclick="setCategory('Toys')"><span>🚗</span>Toys & Games</a><a class="cat" href="#products" onclick="setCategory('Sports')"><span>⚽</span>Sports & Outdoor</a><a class="cat" href="#products" onclick="setCategory('Car')"><span>🚘</span>Car Accessories</a><a class="cat" href="#products" onclick="setCategory('Bike')"><span>🏍️</span>Bike Accessories</a><a class="cat" href="#products" onclick="setCategory('LED')"><span>💡</span>LED Lights & Decoration</a><a class="cat" href="#products" onclick="setCategory('Stationery')"><span>📚</span>Stationery & Office Supplies</a><a class="cat" href="#products" onclick="setCategory('Grocery')"><span>🛒</span>Grocery & Daily Essentials</a><a class="cat" href="#products" onclick="setCategory('Cleaning')"><span>🧽</span>Cleaning Products</a><a class="cat" href="#winter"><span>🧣</span>Winter Collection</a><a class="cat" href="#summer"><span>☀️</span>Summer Collection</a><a class="cat" href="#islamic"><span>🕌</span>Islamic Products</a><a class="cat" href="#deals"><span>🏷️</span>Special Offers & Discounts</a>
+</section>
+<div class="heading" id="products"><div><h2>Hamari products</h2><p>Pasand karein, cart mein daalein</p></div><span class="muted">Search aur category filter available</span></div>
+<div class="tabs"><button class="active" onclick="setTab('all',this)">Khaas offers</button><button onclick="setTab('best',this)">Sab ki pasand</button><button onclick="setTab('new',this)">Naya saman</button></div>
+<section class="grid products" id="productGrid"></section>
+<div class="heading"><div><h2>Deals aur offers</h2><p>Har mauqe ke liye khaas bachat</p></div><a href="#deals" class="textlink">See all deals →</a></div>
+<section class="grid deals"><article class="deal"><small>12% OFF</small><h3>Shehad aur akhrot</h3><p>Pahaar ka saman, kam qeemat mein.</p><a class="btn" href="#products" onclick="setCategory('Grocery')">Deal dekhein</a></article><article class="deal"><small>20% OFF</small><h3>Jewellery offer</h3><p>Jhumka, necklace aur bangles.</p><a class="btn" href="#products" onclick="setCategory('Jewellery')">Deal dekhein</a></article><article class="deal"><small>Special</small><h3>Gift aur Islamic items</h3><p>Tohfay aur namaz ka saman.</p><a class="btn" href="#islamic">Explore</a></article></section>
+<div class="heading"><div><h2>Kashmir ki apni cheezein</h2><p>Pahaar ka shehad, naye akhrot, garam shawl aur haath ka zewar.</p></div></div>
+<section class="grid products" id="localProducts"></section>
+<div class="heading"><div><h2>Zaroorat ke hisab se</h2><p>Apni zaroorat ke mutabiq shopping karein</p></div></div>
+<section class="grid three"><a class="tile" href="#winter"><h3>🧣 Sardi ke liye</h3><p>Sweaters, jackets aur shawls</p></a><a class="tile" href="#women"><h3>💐 Shaadi aur Eid</h3><p>Suits, jewellery aur gifts</p></a><a class="tile" href="#products"><h3>🎁 Tohfa</h3><p>Gift items aur ready gift box</p></a><a class="tile" href="#products"><h3>🧹 Ghar ki safai</h3><p>Cleaning aur home essentials</p></a><a class="tile" href="#products"><h3>🧸 Bachon ke liye</h3><p>Toys, shoes aur baby items</p></a><a class="tile" href="#products"><h3>🏋️ Gym</h3><p>Fitness aur sports items</p></a><a class="tile" href="#islamic"><h3>🕌 Namaz</h3><p>Prayer mats aur tasbih</p></a><a class="tile" href="#products"><h3>🚘 Gari ke liye</h3><p>Car accessories</p></a><a class="tile" href="#products"><h3>💡 Roshni</h3><p>LED lights aur decoration</p></a></section>
+<div class="heading"><div><h2>Budget ke hisab se dekhein</h2><p>Har budget mein shopping</p></div></div>
+<section class="grid three"><a class="tile" href="#products" onclick="setBudget(1000)"><h3>Rs 1,000 tak ka saman →</h3></a><a class="tile" href="#products" onclick="setBudget(2000)"><h3>Rs 2,000 tak ka saman →</h3></a><a class="tile" href="#products" onclick="setBudget(5000)"><h3>Rs 5,000 tak ka saman →</h3></a></section>
+<div class="heading" id="women"><div><h2>Kadhai wale suits</h2><p>Shaadi, Eid ya roz ka pehnawa.</p></div><a class="textlink" href="#products" onclick="setCategory('Women')">Shop women's fashion →</a></div>
+<section class="grid products" id="womenProducts"></section>
+<div class="heading" id="winter"><div><h2>Sardi ki tayyari</h2><p>Sweaters, jackets aur garam shawls.</p></div><a class="textlink" href="#products" onclick="setCategory('Winter')">Shop winter collection →</a></div>
+<section class="grid products" id="winterProducts"></section>
+<div class="heading"><div><h2>Kashmir Mart numbers mein</h2><p>Khidmat aur bharose ka safar</p></div></div>
+<section class="grid stats"><div><strong>56</strong><span>Products dukaan mein</span></div><div><strong>28</strong><span>Orders ghar pohanch gaye</span></div><div><strong>11</strong><span>Zilon mein delivery</span></div><div><strong>4.8 ★</strong><span>Average rating, 110 reviews</span></div></section>
+<div class="promo"><div><h2>Kotli se poore Azad Kashmir tak</h2><p>Order aam tor par 2 se 5 din mein pohanchta hai. Payment saman milne par.</p><p><b>Delivery areas:</b> Kotli, Muzaffarabad, Neelum, Jhelum Valley, Bagh, Haveli, Poonch, Sudhnoti, Mirpur, Bhimber</p></div><a class="btn" href="#contact">Delivery details</a></div>
+<div class="heading"><div><h2>Order karna aasan hai</h2><p>Teen asaan steps mein shopping</p></div></div>
+<section class="grid three"><div class="tile"><h3>01 — Pasand karein</h3><p>Size ya colour chunein aur cart mein daalein.</p></div><div class="tile"><h3>02 — Pata likhein</h3><p>Naam, number aur zila. Phir WhatsApp par order bhejein.</p></div><div class="tile"><h3>03 — Ghar par lein</h3><p>Order phone par confirm karein, phir saman hasil karein.</p></div></section>
+<div class="heading"><div><h2>Customers kya kehte hain</h2><p>Customer feedback (sample reviews)</p></div></div>
+<section class="grid three"><article class="review"><div class="stars">★★★★★</div><p>“WhatsApp par poocha, foran jawab mila. Shukriya!”</p><small>Sample Customer</small></article><article class="review"><div class="stars">★★★★★</div><p>“Quality tasveer jaisi hi nikli. Delivery bhi time par hui.”</p><small>Sample Customer</small></article><article class="review"><div class="stars">★★★★★</div><p>“Packing achi thi, saman bilkul theek mila.”</p><small>Sample Customer</small></article></section>
+<div class="promo"><div><h2>Apni dukaan Kashmir Mart par laayein</h2><p>Partner account banayein aur apne products bhejein. Listing ke liye rabta karein.</p></div><button class="btn" onclick="openModal('partnerModal')">Partner account banayein</button></div>
+<div class="heading" id="blog"><div><h2>Blog se</h2><p>Shopping aur Kashmir se mutaliq maloomat</p></div><a class="textlink" href="#blog">Read all posts →</a></div>
+<section class="grid three"><article class="tile"><h3>Asli Kashmiri shawl ki pehchan kaise karein</h3><p>Oon ka wazan, kinaray ki silai aur kadhai ki ulti taraf — teen cheezein dekhein.</p><small>December 29, 2026</small></article><article class="tile"><h3>Sardi mein akhrot aur shehad kyun khayein</h3><p>Neelum aur Leepa ke akhrot apne zaiqay ke liye mashhoor hain.</p><small>December 25, 2026</small></article><article class="tile"><h3>Bike helmet ka sahi size kaise chunein</h3><p>Sar ka naap lein. Helmet fit ho magar dabaye nahi.</p><small>December 21, 2026</small></article></section>
+</main>
+<footer id="contact"><div class="wrap">
+<div class="grid foot"><div><div class="logo" style="color:#fff">KASHMIR <span>MART</span></div><p>کشمیر کی اپنی آن لائن شاپ<br>Kapray, jootay, gadgets aur ghar ka saman. Azad Kashmir ke har zile mein delivery.</p></div><div><h3>Shop</h3><a href="#men">Men's Fashion</a><a href="#women">Women's Fashion</a><a href="#products">Kids & Baby Products</a><a href="#products">Shoes & Footwear</a><a href="#products">Bags & Wallets</a><a href="#products">All products</a></div><div><h3>Help</h3><a href="#" onclick="openModal('trackModal')">Track order</a><a href="#delivery">Delivery and returns</a><a href="#contact">Contact and location</a><a href="#" onclick="openModal('partnerModal')">Partner account</a><a href="#" onclick="openModal('accountModal')">My account</a><a href="#blog">Blog</a></div><div><h3>Rabta karein</h3><a href="https://wa.me/923078494720">WhatsApp +92 307 8494720</a>
